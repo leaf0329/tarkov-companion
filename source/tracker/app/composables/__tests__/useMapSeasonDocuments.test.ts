@@ -37,9 +37,13 @@ describe('Season document map layer', () => {
       enabled.value = true;
       await nextTick();
       expect(badges()).toHaveLength(getSeasonDocumentPoints(map.value, floor.value).length);
+      expect(badges().some((element) => element.dataset.tier === 'confirmed')).toBe(true);
+      expect(badges().some((element) => element.dataset.tier === 'legacy')).toBe(true);
       expect(container.querySelector('.companion-season-document[tabindex]')).toBeNull();
       expect(container.querySelector('.companion-season-document[title]')).toBeNull();
-      const shared = badges().find((element) => element.dataset.documentTypes!.includes(','))!;
+      const shared = badges().find(
+        (element) => element.dataset.tier === 'confirmed' && element.dataset.documentTypes!.includes(',')
+      )!;
       expect(shared.style.background).toContain('conic-gradient');
       let target!: L.Marker;
       owner.eachLayer((layer) => {
@@ -51,6 +55,15 @@ describe('Season document map layer', () => {
       const details = container.querySelector('[data-testid=season-document-details]')!;
       expect(details.textContent).toContain('companion.season_document_types.project');
       expect(details.textContent).toContain('companion.season_document_types.blueprints');
+      expect(details.textContent).toContain('companion.season_document_statuses.');
+      const legacy = badges().find((element) => element.dataset.tier === 'legacy')!;
+      let legacyTarget!: L.Marker;
+      owner.eachLayer((layer) => {
+        if (layer instanceof L.Marker && layer.getElement()?.contains(legacy)) legacyTarget = layer;
+      });
+      legacyTarget.fire('click', { latlng: legacyTarget.getLatLng() });
+      const legacyDetails = container.querySelector('[data-testid=season-document-details]')!;
+      expect(legacyDetails.textContent).toContain('companion.season_document_statuses.s1_legacy');
       floor.value = 'Tunnels';
       await nextTick();
       expect(badges()).toHaveLength(getSeasonDocumentPoints(map.value, floor.value).length);

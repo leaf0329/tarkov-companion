@@ -33,6 +33,25 @@
             10,
             15
           ]
+        },
+        {
+          "height": [
+            5,
+            10
+          ],
+          "bounds": [
+            [
+              [
+                -190,
+                222
+              ],
+              [
+                -162,
+                237.5
+              ],
+              "accountant building"
+            ]
+          ]
         }
       ],
       "3rd Floor": [
@@ -64,6 +83,44 @@
           "height": [
             -10000,
             -6
+          ]
+        },
+        {
+          "height": [
+            -10000,
+            0
+          ],
+          "bounds": [
+            [
+              [
+                -13,
+                -16
+              ],
+              [
+                28,
+                33
+              ],
+              "center parking"
+            ]
+          ]
+        },
+        {
+          "height": [
+            -10000,
+            2
+          ],
+          "bounds": [
+            [
+              [
+                151,
+                344
+              ],
+              [
+                275,
+                418
+              ],
+              "concordia"
+            ]
           ]
         }
       ]
@@ -1848,199 +1905,155 @@
       }
     ]
   },
-  "https://assets.tarkov.dev/maps/icebreaker/06_infirmary/{z}/{x}/{y}.png": {
+  "https://maps.tarkov.dev/icebreaker/0_infirmary/{z}/{x}/{y}.png": {
     "floors": {
-      "infirmary": [
-        18.92,
-        19.56
+      "infirmary0": [
+        18.2,
+        20.8
       ],
-      "helipad": [
-        19.57,
-        22.1
+      "helipad1": [
+        20.8,
+        23.5
       ],
-      "gymcanteen": [
-        22.2,
-        25.2
+      "gymcanteen2": [
+        23.5,
+        26.4
       ],
-      "accommodationlower": [
-        25.3,
-        28.2
+      "archives3": [
+        26.4,
+        29.1
       ],
-      "accommodationmid": [
-        28.3,
-        31.3
+      "conferenceroom4": [
+        29.1,
+        31.6
       ],
-      "accommodationupper": [
-        31.4,
+      "cabins5": [
+        31.6,
         34.4
       ],
-      "officersdeck": [
-        34.5,
-        37.5
+      "officersdeck6": [
+        34.4,
+        37.1
       ],
-      "stairsblocked": [
-        37.6,
-        40.6
+      "stairsblocked7": [
+        37.1,
+        39.8
       ],
-      "bridge": [
-        40.7,
-        43.7
+      "bridge8": [
+        39.8,
+        43
       ],
-      "bridgeroof": [
-        43.8,
+      "bridgeroof9": [
+        43,
         10000
       ],
-      "controlroom": [
-        -10000,
-        3.5
+      "engineroom3": [
+        -100,
+        12.9
       ],
-      "engineroom": [
-        3.6,
-        5.6
-      ],
-      "engineroomupper": [
+      "fuelpumps2": [
         5.7,
-        8.7
+        15.6
       ],
-      "fuelpumpslower": [
-        8.8,
-        11.8
-      ],
-      "fuelpumps": [
-        11.9,
-        14.9
-      ],
-      "storagesecurity": [
-        15,
-        18.93
+      "storagesecurity1": [
+        15.6,
+        18.2
       ]
     },
     "regions": {
-      "Infirmary": [
+      "Helipad (1)": [
         {
           "height": [
-            18.92,
-            19.56
+            20.8,
+            23.5
           ]
         }
       ],
-      "Helipad": [
+      "Gym/Canteen (2)": [
         {
           "height": [
-            19.57,
-            22.1
+            23.5,
+            26.4
           ]
         }
       ],
-      "Gym/Canteen": [
+      "Archives (3)": [
         {
           "height": [
-            22.2,
-            25.2
+            26.4,
+            29.1
           ]
         }
       ],
-      "Accommodation (lower)": [
+      "Conference Room (4)": [
         {
           "height": [
-            25.3,
-            28.2
+            29.1,
+            31.6
           ]
         }
       ],
-      "Accommodation (mid)": [
+      "Cabins (5)": [
         {
           "height": [
-            28.3,
-            31.3
-          ]
-        }
-      ],
-      "Accommodation (upper)": [
-        {
-          "height": [
-            31.4,
+            31.6,
             34.4
           ]
         }
       ],
-      "Officers' Deck": [
+      "Officers' Deck (6)": [
         {
           "height": [
-            34.5,
-            37.5
+            34.4,
+            37.1
           ]
         }
       ],
-      "Stairs (blocked)": [
+      "Stairs (blocked) (7)": [
         {
           "height": [
-            37.6,
-            40.6
+            37.1,
+            39.8
           ]
         }
       ],
-      "Bridge": [
+      "Bridge (8)": [
         {
           "height": [
-            40.7,
-            43.7
+            39.8,
+            43
           ]
         }
       ],
-      "Bridge Roof": [
+      "Bridge Roof (9)": [
         {
           "height": [
-            43.8,
+            43,
             10000
           ]
         }
       ],
-      "Control Room": [
+      "Engine Room (-3)": [
         {
           "height": [
-            -10000,
-            3.5
+            -100,
+            12.9
           ]
         }
       ],
-      "Engine Room": [
-        {
-          "height": [
-            3.6,
-            5.6
-          ]
-        }
-      ],
-      "Engine Room (upper)": [
+      "Fuel Pumps (-2)": [
         {
           "height": [
             5.7,
-            8.7
+            15.6
           ]
         }
       ],
-      "Fuel Pumps (lower)": [
+      "Storage/Security (-1)": [
         {
           "height": [
-            8.8,
-            11.8
-          ]
-        }
-      ],
-      "Fuel Pumps": [
-        {
-          "height": [
-            11.9,
-            14.9
-          ]
-        }
-      ],
-      "Storage/Security": [
-        {
-          "height": [
-            15,
-            18.93
+            15.6,
+            18.2
           ]
         }
       ]

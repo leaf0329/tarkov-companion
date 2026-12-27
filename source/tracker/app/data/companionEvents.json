@@ -1,0 +1,213 @@
+{
+  "checkedAt": "2026-12-27",
+  "guides": [
+    {
+      "id": "end-of-the-line",
+      "tabLabel": "1.4 新图 · 终点线",
+      "badge": "1.4.0.0 · 全模式 / PvE 可玩",
+      "title": "1.4.0.0 新地图「End of the Line / 终点线」与「指引 / The Guiding Hand」攻略",
+      "checkedAt": "2026-12-27",
+      "scope": "2026-12-26 发布的 1.4.0.0 补丁新增全模式地下地堡地图 End of the Line（社区译作“终点线 / 终点站”，注意区别于地图「码头 / Terminal」）、新 Boss「Povodyr」及 Jaeger 系列解锁任务「The Guiding Hand（指引）」。公开接口（overlay 1.240）已收录新图编号（End_of_line / 6abfb97d7cf98258c40ebf11）、撤离点、与森林的双向转移点及钥匙门；但官方交互底图与该任务线的正式任务编号尚待上游收录，因此暂不加入自动任务勾选列表，也不伪造平面底图或任务坐标。",
+      "highlights": [
+        {
+          "title": "解锁前提",
+          "body": "需要 Jaeger 好感度 2 级（PMC 9 级且声望达到 0.60），并在主线章节「Tour」期间前往海岸线东南角码头瞭望塔操作港口对讲机。"
+        },
+        {
+          "title": "入口与森林双向转移",
+          "body": "森林地图已公开新增 2 处前往 End of the Line 的转移点（在实时地图开启「转移点」即可查看参考坐标）；地堡内可通过「Transit to Woods」返回森林。"
+        },
+        {
+          "title": "已公开撤离点与钥匙",
+          "body": "公开接口收录 2 处撤离点：Flooded Basement（PMC / Scav 公共撤离点）与 Povodyr's Path（PMC 撤离点，需消耗/持有 Povodyr's map × 1）；锁门需 Povodyr's key。是否开放与附加限制以本局游戏提示为准。"
+        },
+        {
+          "title": "新 Boss：Povodyr（波沃德尔）",
+          "body": "原 GRU 特战指挥官，带领老兵信徒（Followers）驻守地堡上层区域。接近时伴随口哨声，并受 3-(b-TG)-alpha 幻觉效果影响而刷出可被打散的幻影敌人，交火时注意分辨本体。"
+        }
+      ],
+      "tasks": [
+        {
+          "slug": "guiding-hand-failed-retreat",
+          "name": "指引：撤退失败 / The Guiding Hand - Failed Retreat",
+          "trader": "猎人 Jaeger",
+          "maps": "储备站 Reserve",
+          "prerequisite": "Jaeger LL2 + 海岸线码头瞭望塔港口对讲机互动",
+          "objectives": [
+            "在储备站调查通往森林的转移区域。",
+            "在储备站调查第一营房。",
+            "在储备站调查第二营房。"
+          ],
+          "notes": [
+            "进入对应点位触发探索完成提示即可；任务编号尚未进入公开接口，暂需游戏内核对进度。"
+          ],
+          "source": "https://www.eftarkov.com/task-tree"
+        },
+        {
+          "slug": "guiding-hand-trails",
+          "name": "指引：足迹 / The Guiding Hand - Trails",
+          "trader": "猎人 Jaeger",
+          "maps": "灯塔 Lighthouse / 森林 Woods / 海关 Customs",
+          "prerequisite": "The Guiding Hand - Failed Retreat",
+          "objectives": [
+            "在灯塔与海岸线转移区域附近查找并阅读 Povodyr 留下的痕迹/笔记。",
+            "在灯塔与森林转移区域附近查找并阅读 Povodyr 留下的痕迹/笔记。",
+            "在海关与储备站转移区域附近查找并阅读 Povodyr 留下的痕迹/笔记。"
+          ],
+          "notes": [
+            "社区攻略指出三份笔记位于对应地图转移区附近的尸体旁；精确三维坐标尚未公开，不标成固定任务点。"
+          ],
+          "source": "https://escapefromtarkov.fandom.com/wiki/End_of_Line"
+        },
+        {
+          "slug": "guiding-hand-in-beasts-skin",
+          "name": "指引：野兽之皮 / The Guiding Hand - In Beast's Skin",
+          "trader": "猎人 Jaeger",
+          "maps": "多图并行追踪",
+          "prerequisite": "The Guiding Hand - Trails",
+          "objectives": [
+            "完成 Povodyr 的三项试炼任务：The Mark（印记）、Blind Ones（盲者）与 Master of The Dark（黑暗大师）。"
+          ],
+          "notes": [
+            "本任务为阶段追踪总任务，完成 Trails 后会同步开启下方三项并行试炼。"
+          ],
+          "source": "https://www.eftarkov.com/task-tree"
+        },
+        {
+          "slug": "guiding-hand-the-mark",
+          "name": "指引：印记 / The Guiding Hand - The Mark",
+          "trader": "猎人 Jaeger",
+          "maps": "灯塔 Lighthouse / 储备站 Reserve / 海岸线 Shoreline",
+          "prerequisite": "The Guiding Hand - Trails",
+          "objectives": [
+            "在灯塔「山间小路」撤离点旁的沙袋处埋藏 1 把杀手的刀（6Kh5 刺刀）。",
+            "在储备站「峭壁斜坡」撤离点旁的红色沙箱处埋藏 1 把杀手的刀。",
+            "在海岸线「攀岩者之路」撤离点附近云杉树旁埋藏 1 把杀手的刀。"
+          ],
+          "notes": [
+            "共需 3 把杀手的刀（Killer's knife / 6Kh5 刺刀），商人库存通常紧张，建议提前收集或兑换。"
+          ],
+          "source": "https://www.eftarkov.com/task-tree"
+        },
+        {
+          "slug": "guiding-hand-blind-ones",
+          "name": "指引：盲者 / The Guiding Hand - Blind Ones",
+          "trader": "猎人 Jaeger",
+          "maps": "森林 Woods / 灯塔 Lighthouse / 储备站 Reserve",
+          "prerequisite": "The Guiding Hand - Trails",
+          "objectives": [
+            "在森林、灯塔或储备站中，一命不死连续消灭 2 名 PMC。"
+          ],
+          "notes": [
+            "社区实测 PvE 模式下的 AI PMC 计入进度；阵亡会重置计数，建议优先稳健推进。"
+          ],
+          "source": "https://www.eftarkov.com/task-tree"
+        },
+        {
+          "slug": "guiding-hand-master-of-the-dark",
+          "name": "指引：黑暗大师 / The Guiding Hand - Master of The Dark",
+          "trader": "猎人 Jaeger",
+          "maps": "森林 Woods / 立交桥 Interchange / 灯塔 Lighthouse / 海关 Customs",
+          "prerequisite": "The Guiding Hand - Trails",
+          "objectives": [
+            "夜间（22:00–06:00）在森林消灭 3 名任意目标。",
+            "夜间（22:00–06:00）在立交桥消灭 3 名任意目标。",
+            "夜间（22:00–06:00）在灯塔消灭 3 名任意目标。",
+            "夜间（22:00–06:00）在海关消灭 3 名任意目标。"
+          ],
+          "notes": [
+            "Scav 与 PMC 均计入目标数；注意战局时段限制为游戏内 22:00 至 06:00。"
+          ],
+          "source": "https://www.eftarkov.com/task-tree"
+        },
+        {
+          "slug": "guiding-hand-end-of-the-line",
+          "name": "终点线 / End of the Line",
+          "trader": "猎人 Jaeger",
+          "maps": "End of the Line（可经森林转移进入）",
+          "prerequisite": "完成 In Beast's Skin（三项试炼）",
+          "objectives": [
+            "进入地下地堡新图 End of the Line 并推进与 Boss Povodyr 相关的后续目标。"
+          ],
+          "notes": [
+            "该图底图尚待 tarkov.dev / 社区完成校准，选中「End of the Line」地图时可查看已公开的撤离点、转移点与钥匙摘要；日志组件已登记 End_of_line 场景名。"
+          ],
+          "source": "https://www.escapefromtarkov.com/news"
+        }
+      ]
+    },
+    {
+      "id": "season-2-untar",
+      "tabLabel": "第二赛季 · UNTAR",
+      "badge": "第二赛季 · 2026-12-26 开启",
+      "title": "第二赛季「UNTAR Control（统合管制）」与冬季活动攻略",
+      "checkedAt": "2026-12-27",
+      "scope": "第二赛季「UNTAR Control」随 1.4.0.0 补丁上线，结束日期尚未公布。其中「第二赛季免费战斗通行证」与「藏身处圣诞树」全模式（PvE / PvP / 赛季服）可用；而 UNTAR 巡逻规则、全局修正、欧元跳蚤市场及下方 [UNTAR Control] 任务线为 PvP 赛季服专属，不影响常驻 PvE 角色进度。",
+      "highlights": [
+        {
+          "title": "第二赛季战斗通行证与文件点位说明（全模式共享）",
+          "body": "11 页免费通行证跨 PvE / PvP / 赛季服共享进度，收集 8 类第二赛季文件（财务、PMC、项目、蓝图、测试、员工、医疗、技术）推进解锁；11 张地图的文件类型分布与第一赛季一致。实时地图「图层 → 第二赛季文件」已升级为 11 张地图共 379 处分级参考刷点：① 实心圆为第二赛季已核实（85 处，含 39 处已复核重合点与 46 处本季新增/调整点，点击显示中文点位提示，社区图配准 RMS 0.65m–5.38m，已剔除存疑点）；② 空心环为去重后的第一赛季官方三维点参考（294 处，覆盖含迷宫在内的全 11 图，方便排查本季重合沿用点，点击明确标注待本季复核）。破冰船与终点线尚无已核实文件刷点，不作猜测标注。"
+        },
+        {
+          "title": "冬季活动与藏身处圣诞树",
+          "body": "藏身处「圣诞树」（含 30 项节日配方）已随本次公开数据更新同步收录。官方同期开放冬季 Twitch 掉宝（北京时间 2026-12-27 23:00 至 2027-01-05 22:59）与圣诞折扣（截至 2027-01-11）。"
+        },
+        {
+          "title": "赛季服 UNTAR 规则与新增 UN 载具撤离点",
+          "body": "PvP 赛季服需先从和平使者处购买并装备 UNTAR radio（91 欧元），未装备时任何击杀都会立即被标为 UNTAR 敌对；闯入封锁带或开启 UN 容器同样会招致敌对。1.4.0.0 在海关、森林、灯塔、海岸线、立交桥、街区、中心区新增 7 处 UN 载具撤离点（赛季服载具撤离改用欧元且不加黑商声望）。"
+        }
+      ],
+      "tasks": [
+        {
+          "slug": "untar-peace-begins-with-me",
+          "name": "和平始于我 / [UNTAR Control] Peace Begins with Me",
+          "trader": "和平使者 Peacekeeper（仅 PvP 赛季服）",
+          "maps": "中心区 / 立交桥 / 街区 / 海关 / 森林 / 海岸线 / 灯塔",
+          "prerequisite": "赛季服角色 + 购买并装备 UNTAR radio",
+          "objectives": [
+            "装备 UNTAR radio，在指定 7 张地图消灭 5 名 Scav（不含工厂与储备站）。",
+            "任务期间不得攻击 UNTAR 人员。"
+          ],
+          "notes": [
+            "攻击 UNTAR 士兵会导致子目标失败；完成后解锁和平使者 1 级 UNTAR radio 常规购买。"
+          ],
+          "source": "https://www.escapefromtarkov.com/news"
+        },
+        {
+          "slug": "untar-lay-the-cable",
+          "name": "铺设电缆 / [UNTAR Control] Lay the Cable",
+          "trader": "和平使者 Peacekeeper（仅 PvP 赛季服）",
+          "maps": "海关 Customs / 立交桥 Interchange",
+          "prerequisite": "Peace Begins with Me",
+          "objectives": [
+            "在海关新加油站上方的 UNTAR 观察哨小屋内埋藏 1 件电子或能源类物品。",
+            "在海关 UN 检查站撤离点小屋内埋藏 1 件电子或能源类物品。",
+            "在立交桥通往海关转移点的乌拉尔卡车旁桌子上埋藏 1 件电子或能源类物品。",
+            "在立交桥 ULTRA 商场南侧 UNTAR 营地储藏区埋藏 1 件电子或能源类物品。",
+            "任务期间不得攻击 UNTAR 人员。"
+          ],
+          "notes": [
+            "普通廉价电子/能源物品（如电线、电池、电容等）即可满足埋藏要求，以游戏内任务物品清单为准。"
+          ],
+          "source": "https://www.escapefromtarkov.com/news"
+        },
+        {
+          "slug": "untar-rerouting",
+          "name": "重新规划路线… / [UNTAR Control] Rerouting...",
+          "trader": "和平使者 Peacekeeper（仅 PvP 赛季服）",
+          "maps": "森林 Woods",
+          "prerequisite": "Lay the Cable",
+          "objectives": [
+            "在森林取得并上交 UN 机动部队行动报告。",
+            "在森林消灭 10 名目标。",
+            "任务期间不得攻击 UNTAR 人员。"
+          ],
+          "notes": [
+            "后续章节仍随赛季进度更新，精确任务编号与点位坐标以游戏内及后续公开接口为准。"
+          ],
+          "source": "https://tarkov.help/"
+        }
+      ]
+    }
+  ]
+}

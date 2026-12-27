@@ -10,21 +10,59 @@
   >
     <div
       v-if="isMapUnavailable"
-      class="bg-surface-900 flex w-full flex-col items-center justify-center rounded"
+      class="bg-surface-900 flex w-full flex-col items-center justify-center overflow-y-auto rounded p-4"
       :class="props.fill ? 'min-h-0 flex-1' : 'h-100 sm:h-125 lg:h-150'"
       :style="mapHeightStyle"
     >
-      <UIcon name="i-mdi-map-marker-off" class="text-surface-500 mb-4 h-16 w-16" />
-      <h3 class="text-surface-300 mb-2 text-lg font-semibold">
+      <UIcon name="i-mdi-map-marker-off" class="text-surface-500 mb-3 h-12 w-12 shrink-0" />
+      <h3 class="text-surface-300 mb-1.5 text-base font-semibold">
         {{ t('maps.not_available_title') }}
       </h3>
-      <p class="text-surface-500 max-w-md text-center text-sm">
+      <p class="text-surface-400 max-w-md text-center text-xs leading-relaxed sm:text-sm">
         {{
           t('maps.not_available_description', {
             mapName: props.map?.name || t('maps.placeholder'),
           })
         }}
       </p>
+      <section
+        v-if="unavailableMapIntel.hasDetails"
+        data-testid="unavailable-map-intel"
+        class="border-surface-700 bg-surface-950/70 mt-4 w-full max-w-md space-y-2.5 rounded-lg border p-3 text-left text-xs"
+      >
+        <div v-if="unavailableMapIntel.extracts.length">
+          <strong class="text-surface-200 block">{{ t('companion.unavailable_extracts') }}</strong>
+          <ul class="text-surface-300 mt-1 space-y-1 pl-4 list-disc">
+            <li v-for="extract in unavailableMapIntel.extracts" :key="extract.id">
+              <span>{{ extract.name }}</span>
+              <span class="text-surface-400">（{{ extract.faction }}）</span>
+              <span v-if="extract.item" class="text-amber-300"> · {{ extract.item }}</span>
+            </li>
+          </ul>
+        </div>
+        <div v-if="unavailableMapIntel.transits.length">
+          <strong class="text-surface-200 block">{{ t('companion.transits') }}</strong>
+          <ul class="text-surface-300 mt-1 space-y-1 pl-4 list-disc">
+            <li v-for="transit in unavailableMapIntel.transits" :key="transit.id">
+              {{ transit.label }}
+            </li>
+          </ul>
+        </div>
+        <div v-if="unavailableMapIntel.locks.length">
+          <strong class="text-surface-200 block">{{ t('companion.key_rooms') }}</strong>
+          <ul class="text-surface-300 mt-1 space-y-1 pl-4 list-disc">
+            <li v-for="lockKey in unavailableMapIntel.locks" :key="lockKey">{{ lockKey }}</li>
+          </ul>
+        </div>
+        <p class="text-surface-400 leading-relaxed">{{ t('companion.unavailable_map_intel_note') }}</p>
+        <NuxtLink
+          v-if="!props.compactControls"
+          to="/companion-events"
+          class="text-primary-400 inline-block hover:underline"
+        >
+          {{ t('companion.unavailable_map_guide_link') }}
+        </NuxtLink>
+      </section>
     </div>
     <template v-else>
       <div
@@ -554,6 +592,16 @@
               <span class="h-2 w-2 rounded-full border border-black/50" :style="{ backgroundColor: document.color }" />
               {{ t('companion.season_document_types.' + document.key) }}
             </span>
+            <span v-if="visibleDocumentTypes.length" class="text-surface-400 flex items-center gap-2">
+              <span class="flex items-center gap-1">
+                <span class="bg-surface-200 h-2 w-2 rounded-full border border-black/60" />
+                {{ t('companion.season_document_tier_confirmed') }}
+              </span>
+              <span class="flex items-center gap-1">
+                <span class="border-surface-200 bg-surface-950/80 h-2.5 w-2.5 rounded-full border-2" />
+                {{ t('companion.season_document_tier_legacy') }}
+              </span>
+            </span>
             <span v-if="!visibleDocumentTypes.length">{{ t('companion.season_documents_empty') }}</span>
           </div>
         </div>
@@ -787,7 +835,7 @@
   import LeafletObjectiveTooltip from '@/features/maps/LeafletObjectiveTooltip.vue';
   import { renderCompanionMarkers } from '@/features/maps/utils/companionMarkers';
   import { detailedMapFor, referenceMapFor, withDetailedMap } from '@/features/maps/utils/detailedMaps';
-  import { createExtractDetails } from '@/features/maps/utils/mapPointDetails';
+  import { createExtractDetails, getTransitLabel } from '@/features/maps/utils/mapPointDetails';
   import { bindMapPointPopup } from '@/features/maps/utils/mapPointPopup';
   import { getMarksHash, type MapMark } from '@/features/maps/utils/marksHash';
   import {
@@ -937,6 +985,37 @@
   });
   const isMapUnavailable = computed(() => {
     return props.map?.unavailable === true;
+  });
+  const unavailableMapIntel = computed(() => {
+    const extracts = (props.map?.extracts ?? []).map((extract) => ({
+      id: extract.id,
+      name: extract.name,
+      faction: t(`companion.extract_factions.${extract.faction ?? 'unknown'}`),
+      item: extract.transferItem
+        ? t('companion.extract_item_required', {
+            name: itemName(extract.transferItem.item) ?? t('companion.item_unknown'),
+            count: extract.transferItem.count,
+          })
+        : '',
+    }));
+    const transits = (props.map?.transits ?? []).map((transit) => {
+      const destination = mapMetadata.maps.find((candidate) => candidate.id === transit.map)?.name;
+      return {
+        id: transit.id,
+        label: getTransitLabel(transit, destination, t),
+      };
+    });
+    const locks = [
+      ...new Set(
+        (props.map?.locks ?? []).map((lock) => itemName(lock.key) ?? t('companion.key_unknown'))
+      ),
+    ];
+    return {
+      extracts,
+      transits,
+      locks,
+      hasDetails: extracts.length > 0 || transits.length > 0 || locks.length > 0,
+    };
   });
   const mapShowSelfObjectives = computed({
     get: () => preferencesStore.getMapShowSelfObjectives,

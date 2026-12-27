@@ -1,55 +1,131 @@
 {
-  "season": 1,
-  "seasonName": "KORD BREACH",
-  "checkedAt": "2026-11-23",
+  "season": "UNTAR Control (Season 2)",
+  "checkedAt": "2026-12-27",
+  "source": {
+    "label": "Tarkov Docs Map + tarkov.dev",
+    "url": "https://tarkovdocsmap.com/",
+    "checkedAt": "2026-12-27",
+    "note": "8 类第二赛季文件正式物品编号取自 tarkovtracker.org / tarkov.dev 公开接口（overlay 1.240）；全部 11 张地图共收录 379 处参考点位（含 9 处多类混合点），分为两级展示：① 第二赛季已核实（实心圆，85 处：基于 Tarkov Docs Map 2026-12-27 数据并剔除 1 处 UNCONFIRMED 存疑点，其中 39 处与第一赛季精确重合直接沿用 tarkov.dev 官方三维坐标，46 处通过官方坐标与任务点锚点作平面校准，各图 RMS 0.65m–5.38m）；② 第一赛季既有官方点参考（空心环，去重后 294 处，来自 tarkov.dev / TarkovTracker 1.185 公开三维坐标，覆盖含迷宫在内的全 11 图，供排查第二赛季沿用重合点，未冒充第二赛季已逐点复核）。破冰船与终点线尚无已核实文件刷点。",
+    "calibration": [
+      {
+        "map": "factory",
+        "view": "minified",
+        "matchedAnchors": "28/30",
+        "rmsMeters": 1.46,
+        "maxMeters": 4.16
+      },
+      {
+        "map": "customs",
+        "view": "full-normal",
+        "matchedAnchors": "14/30",
+        "rmsMeters": 5.09,
+        "maxMeters": 9.41
+      },
+      {
+        "map": "woods",
+        "view": "base",
+        "matchedAnchors": "28/30",
+        "rmsMeters": 5.38,
+        "maxMeters": 14.48
+      },
+      {
+        "map": "lighthouse",
+        "view": "base",
+        "matchedAnchors": "18/32",
+        "rmsMeters": 1.79,
+        "maxMeters": 3.08
+      },
+      {
+        "map": "shoreline",
+        "view": "base",
+        "matchedAnchors": "20/32",
+        "rmsMeters": 3.74,
+        "maxMeters": 9.06
+      },
+      {
+        "map": "reserve",
+        "view": "exact-s1-match",
+        "matchedAnchors": "6/6",
+        "rmsMeters": 0,
+        "maxMeters": 0
+      },
+      {
+        "map": "interchange",
+        "view": "minified",
+        "matchedAnchors": "30/31",
+        "rmsMeters": 2.99,
+        "maxMeters": 7.65
+      },
+      {
+        "map": "streets",
+        "view": "base",
+        "matchedAnchors": "17/30",
+        "rmsMeters": 1.8,
+        "maxMeters": 5.45
+      },
+      {
+        "map": "lab",
+        "view": "base",
+        "matchedAnchors": "24/36",
+        "rmsMeters": 0.65,
+        "maxMeters": 1.8
+      },
+      {
+        "map": "ground-zero",
+        "view": "base",
+        "matchedAnchors": "14/15",
+        "rmsMeters": 2.14,
+        "maxMeters": 3.68
+      }
+    ]
+  },
+  "legacySource": {
+    "label": "TarkovTracker / tarkov.dev（第一赛季官方三维点）",
+    "url": "https://tarkovtracker.org/api/tarkov/tasks-core?lang=zh&gameMode=pve",
+    "checkedAt": "2026-11-23"
+  },
   "types": [
     {
       "key": "pmc",
-      "id": "6a317b9692cfdcddcb02a58e",
+      "id": "6aede7f459cabf487f9259ad",
       "color": "#f8fafc"
     },
     {
       "key": "financial",
-      "id": "6a31807f17005505b70d5827",
+      "id": "6aede7f3179ad57c2e08dc67",
       "color": "#facc15"
     },
     {
       "key": "project",
-      "id": "6a3181f178450ec91c0ea1aa",
+      "id": "6aede7f52510c33996f99bd6",
       "color": "#fb923c"
     },
     {
       "key": "blueprints",
-      "id": "6a31824878450ec91c0ea1ae",
+      "id": "6aede7f6c40bc141ae6e05f8",
       "color": "#22d3ee"
     },
     {
       "key": "test",
-      "id": "6a31828557705071410ca00e",
+      "id": "6aede7f7493dd60fdd6aec84",
       "color": "#a78bfa"
     },
     {
       "key": "user",
-      "id": "6a3182b72fd891345e047eef",
+      "id": "6aede7f80d6d8715ffecbd7d",
       "color": "#60a5fa"
     },
     {
       "key": "medical",
-      "id": "6a3182dc6cd8de21cf0a3a7d",
+      "id": "6aede7f95a386fe500765966",
       "color": "#4ade80"
     },
     {
       "key": "technical",
-      "id": "6a31830dde69ceafd805afa0",
+      "id": "6aede7fa93dc8cb89cdfb5df",
       "color": "#f87171"
     }
   ],
-  "source": {
-    "label": "tarkov.dev / TarkovTracker",
-    "url": "https://tarkovtracker.org/api/tarkov/tasks-core?lang=zh&gameMode=pve",
-    "version": "1.185",
-    "pvpPositionsVerified": true
-  },
   "maps": [
     {
       "mapIds": [
@@ -58,313 +134,411 @@
       ],
       "spawns": [
         {
-          "id": "factory-1",
-          "position": {
-            "x": 23.08,
-            "y": 9.121,
-            "z": 37.914
-          },
-          "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "factory-2",
-          "position": {
-            "x": -18.848,
-            "y": -2.274,
-            "z": 47.019
-          },
-          "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "factory-3",
-          "position": {
-            "x": -1.272,
-            "y": -2.466,
-            "z": 49.039
-          },
-          "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "factory-4",
-          "position": {
-            "x": -21.322,
-            "y": 3.05,
-            "z": 29.466
-          },
-          "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "factory-5",
-          "position": {
-            "x": 73.714,
-            "y": 0.636,
-            "z": -34.413
-          },
-          "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "factory-6",
-          "position": {
-            "x": 55.694,
-            "y": 0.758,
-            "z": 24.55
-          },
-          "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "factory-7",
+          "id": "factory-s2-1",
           "position": {
             "x": 28.791,
             "y": 8.819,
             "z": 36.963
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s2_overlap",
+          "note": "办公区三层破门房内，倒地矮凳旁"
         },
         {
-          "id": "factory-8",
-          "position": {
-            "x": 13.302,
-            "y": 1.186,
-            "z": 42.809
-          },
-          "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "factory-9",
-          "position": {
-            "x": 27.088,
-            "y": 1.762,
-            "z": 41.015
-          },
-          "documentIds": [
-            "6a3181f178450ec91c0ea1aa",
-            "6a31824878450ec91c0ea1ae"
-          ]
-        },
-        {
-          "id": "factory-10",
-          "position": {
-            "x": 25.968,
-            "y": 4.117,
-            "z": -18.99
-          },
-          "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "factory-11",
-          "position": {
-            "x": 30.529,
-            "y": 0.818,
-            "z": -34.902
-          },
-          "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "factory-12",
-          "position": {
-            "x": 36.719,
-            "y": 0.25,
-            "z": -35.36
-          },
-          "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "factory-13",
-          "position": {
-            "x": 41.579,
-            "y": 0.248,
-            "z": -15.488
-          },
-          "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "factory-14",
-          "position": {
-            "x": 12.055,
-            "y": 8.102,
-            "z": 40.817
-          },
-          "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "factory-15",
-          "position": {
-            "x": 11.985,
-            "y": 8.084,
-            "z": 37.959
-          },
-          "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
-        },
-        {
-          "id": "factory-16",
-          "position": {
-            "x": -21.072,
-            "y": -1.82,
-            "z": 48.715
-          },
-          "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
-        },
-        {
-          "id": "factory-17",
-          "position": {
-            "x": -15.315,
-            "y": 1.01,
-            "z": -26.71
-          },
-          "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
-        },
-        {
-          "id": "factory-18",
-          "position": {
-            "x": 47.294,
-            "y": 1.128,
-            "z": -46.077
-          },
-          "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
-        },
-        {
-          "id": "factory-19",
-          "position": {
-            "x": 54.363,
-            "y": 1.572,
-            "z": 22.039
-          },
-          "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
-        },
-        {
-          "id": "factory-20",
-          "position": {
-            "x": 19.458,
-            "y": -2.513,
-            "z": -22.224
-          },
-          "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
-        },
-        {
-          "id": "factory-21",
+          "id": "factory-s2-2",
           "position": {
             "x": 26.513,
             "y": 8.601,
             "z": 34.62
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_overlap",
+          "note": "办公区三层走廊铁柜抽屉内"
         },
         {
-          "id": "factory-22",
-          "position": {
-            "x": 28.009,
-            "y": 9.396,
-            "z": 40.587
-          },
-          "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
-        },
-        {
-          "id": "factory-23",
+          "id": "factory-s2-3",
           "position": {
             "x": 13.221,
             "y": 1.408,
             "z": 38.554
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8",
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s2_overlap",
+          "note": "办公区一层办公桌抽屉内"
         },
         {
-          "id": "factory-24",
+          "id": "factory-s2-4",
           "position": {
-            "x": 27.636,
-            "y": 4.414,
-            "z": -35.663
+            "x": 36.719,
+            "y": 0.25,
+            "z": -35.36
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8",
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s2_overlap",
+          "note": "医疗楼一层厨房外走廊，推车与木架之间地面"
         },
         {
-          "id": "factory-25",
+          "id": "factory-s2-5",
           "position": {
-            "x": 25.713,
-            "y": 0.426,
-            "z": -34.936
+            "x": 55.694,
+            "y": 0.758,
+            "z": 24.55
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_overlap",
+          "note": "维修车间安全帽下方边桌格内"
         },
         {
-          "id": "factory-26",
+          "id": "factory-s2-6",
           "position": {
-            "x": 33.817,
-            "y": 0.746,
-            "z": -35.832
+            "x": 13.302,
+            "y": 1.186,
+            "z": 42.809
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s2_overlap",
+          "note": "办公区一层书堆中"
         },
         {
-          "id": "factory-27",
-          "position": {
-            "x": 32.242,
-            "y": 0.804,
-            "z": 17.515
-          },
-          "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
-        },
-        {
-          "id": "factory-28",
+          "id": "factory-s2-7",
           "position": {
             "x": 21.387,
             "y": 8.617,
             "z": 39.537
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_overlap",
+          "note": "办公区三层办公室桌抽屉内"
+        },
+        {
+          "id": "factory-s2-8",
+          "position": {
+            "x": 11.985,
+            "y": 8.084,
+            "z": 37.959
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_overlap",
+          "note": "办公区三层敞开的文件柜旁地面"
+        },
+        {
+          "id": "factory-s2-9",
+          "position": {
+            "x": 30.529,
+            "y": 0.818,
+            "z": -34.902
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_overlap",
+          "note": "医疗楼一层储物柜内"
+        },
+        {
+          "id": "factory-s2-10",
+          "position": {
+            "x": 19.458,
+            "y": -2.513,
+            "z": -22.224
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_overlap",
+          "note": "地下隧道靠墙尸体双腿间"
+        },
+        {
+          "id": "factory-s2-11",
+          "position": {
+            "x": 23.29,
+            "y": -2.2,
+            "z": -15.11
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_new",
+          "note": "地下隧道柱子旁的箱子上"
+        },
+        {
+          "id": "factory-s2-12",
+          "position": {
+            "x": 41.579,
+            "y": 0.248,
+            "z": -15.488
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_overlap",
+          "note": "泵站内左侧蓝色储物柜底部旁"
+        },
+        {
+          "id": "factory-s2-13",
+          "position": {
+            "x": 26.87,
+            "y": 1.76,
+            "z": 40.66
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_new",
+          "note": "后院窗户可进的办公室地面，书桌与文件柜之间"
+        },
+        {
+          "id": "factory-s2-14",
+          "position": {
+            "x": 35.7,
+            "y": 4.2,
+            "z": -17.75
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_new",
+          "note": "二层高架走廊的托盘堆上"
+        },
+        {
+          "id": "factory-s2-15",
+          "position": {
+            "x": 25.968,
+            "y": 4.117,
+            "z": -18.99
+          },
+          "documentIds": [
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s2_overlap",
+          "note": "二层医疗室台面与柜子之间地面"
+        },
+        {
+          "id": "factory-s2-16",
+          "position": {
+            "x": 23.08,
+            "y": 9.121,
+            "z": 37.914
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_overlap",
+          "note": "办公区三层办公室文件柜顶上"
+        },
+        {
+          "id": "factory-s2-17",
+          "position": {
+            "x": 27.088,
+            "y": 1.762,
+            "z": 41.015
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_overlap",
+          "note": "后院办公室书桌上、电脑机箱上方"
+        },
+        {
+          "id": "factory-s2-18",
+          "position": {
+            "x": 18.59,
+            "y": 8.6,
+            "z": 37.61
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_new",
+          "note": "办公区三层保险箱对面 L 形书桌上"
+        },
+        {
+          "id": "factory-s2-19",
+          "position": {
+            "x": 33.817,
+            "y": 0.746,
+            "z": -35.832
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8",
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s2_overlap",
+          "note": "医疗楼厨房橱柜最下层隔板"
+        },
+        {
+          "id": "factory-s2-20",
+          "position": {
+            "x": -1.272,
+            "y": -2.466,
+            "z": 49.039
+          },
+          "documentIds": [
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s2_overlap",
+          "note": "地下室两只木箱之间的托盘上"
+        },
+        {
+          "id": "factory-s1-2",
+          "position": {
+            "x": -18.848,
+            "y": -2.274,
+            "z": 47.019
+          },
+          "documentIds": [
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "factory-s1-4",
+          "position": {
+            "x": -21.322,
+            "y": 3.05,
+            "z": 29.466
+          },
+          "documentIds": [
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "factory-s1-5",
+          "position": {
+            "x": 73.714,
+            "y": 0.636,
+            "z": -34.413
+          },
+          "documentIds": [
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "factory-s1-14",
+          "position": {
+            "x": 12.055,
+            "y": 8.102,
+            "z": 40.817
+          },
+          "documentIds": [
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "factory-s1-16",
+          "position": {
+            "x": -21.072,
+            "y": -1.82,
+            "z": 48.715
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "factory-s1-17",
+          "position": {
+            "x": -15.315,
+            "y": 1.01,
+            "z": -26.71
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "factory-s1-18",
+          "position": {
+            "x": 47.294,
+            "y": 1.128,
+            "z": -46.077
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "factory-s1-19",
+          "position": {
+            "x": 54.363,
+            "y": 1.572,
+            "z": 22.039
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "factory-s1-22",
+          "position": {
+            "x": 28.009,
+            "y": 9.396,
+            "z": 40.587
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "factory-s1-24",
+          "position": {
+            "x": 27.636,
+            "y": 4.414,
+            "z": -35.663
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "factory-s1-25",
+          "position": {
+            "x": 25.713,
+            "y": 0.426,
+            "z": -34.936
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "factory-s1-27",
+          "position": {
+            "x": 32.242,
+            "y": 0.804,
+            "z": 17.515
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         }
       ]
     },
@@ -374,314 +548,415 @@
       ],
       "spawns": [
         {
-          "id": "customs-1",
+          "id": "customs-s2-1",
           "position": {
-            "x": 77.669,
-            "y": 5.458,
-            "z": -154.577
+            "x": 257.08,
+            "y": 6,
+            "z": -64.66
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s2_new",
+          "note": "工业厂房（Panda）二层办公室进门右侧书架"
         },
         {
-          "id": "customs-2",
-          "position": {
-            "x": -204.009,
-            "y": 7.849,
-            "z": -109.545
-          },
-          "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
-        },
-        {
-          "id": "customs-3",
-          "position": {
-            "x": -205.275,
-            "y": 2.513,
-            "z": -32.772
-          },
-          "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
-        },
-        {
-          "id": "customs-4",
-          "position": {
-            "x": 90.152,
-            "y": 8.195,
-            "z": -54.084
-          },
-          "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
-        },
-        {
-          "id": "customs-5",
-          "position": {
-            "x": 203.43,
-            "y": 2.513,
-            "z": -121.9
-          },
-          "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
-        },
-        {
-          "id": "customs-6",
-          "position": {
-            "x": 464.27,
-            "y": 3.507,
-            "z": -62.709
-          },
-          "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
-        },
-        {
-          "id": "customs-7",
-          "position": {
-            "x": 64.258,
-            "y": 2.376,
-            "z": -106.896
-          },
-          "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
-        },
-        {
-          "id": "customs-8",
-          "position": {
-            "x": 68.326,
-            "y": 8.815,
-            "z": -63.543
-          },
-          "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
-        },
-        {
-          "id": "customs-9",
-          "position": {
-            "x": 227.169,
-            "y": 2.891,
-            "z": 161.088
-          },
-          "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
-        },
-        {
-          "id": "customs-10",
-          "position": {
-            "x": 317.568,
-            "y": 2.306,
-            "z": -186.194
-          },
-          "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
-        },
-        {
-          "id": "customs-11",
-          "position": {
-            "x": 264.694,
-            "y": 13.652,
-            "z": -75.73
-          },
-          "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
-        },
-        {
-          "id": "customs-12",
-          "position": {
-            "x": 224.079,
-            "y": 0.978,
-            "z": 140.917
-          },
-          "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
-        },
-        {
-          "id": "customs-13",
-          "position": {
-            "x": 170.985,
-            "y": 6.541,
-            "z": 154.7
-          },
-          "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
-        },
-        {
-          "id": "customs-14",
-          "position": {
-            "x": 173.382,
-            "y": 3.503,
-            "z": 182.902
-          },
-          "documentIds": [
-            "6a31807f17005505b70d5827",
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "customs-15",
-          "position": {
-            "x": 78.635,
-            "y": 5.224,
-            "z": -159.245
-          },
-          "documentIds": [
-            "6a31807f17005505b70d5827",
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "customs-16",
-          "position": {
-            "x": -202.764,
-            "y": 7.371,
-            "z": -104.913
-          },
-          "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "customs-17",
-          "position": {
-            "x": -185.166,
-            "y": 1.759,
-            "z": -184.338
-          },
-          "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "customs-18",
-          "position": {
-            "x": 90.379,
-            "y": 8.12,
-            "z": -59.921
-          },
-          "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "customs-19",
+          "id": "customs-s2-2",
           "position": {
             "x": 197.148,
             "y": 3.276,
             "z": -101.671
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s2_overlap",
+          "note": "要塞（Fortress）一层小铺位房间货架上"
         },
         {
-          "id": "customs-20",
+          "id": "customs-s2-3",
           "position": {
-            "x": 106.355,
-            "y": 2.622,
-            "z": -87.035
+            "x": 257.12,
+            "y": 6,
+            "z": -77.5
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s2_new",
+          "note": "工业厂房（Panda）二层办公桌后方架子中层"
         },
         {
-          "id": "customs-21",
+          "id": "customs-s2-4",
+          "position": {
+            "x": 254.93,
+            "y": 6,
+            "z": -73.54
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s2_new",
+          "note": "工业厂房（Panda）二层办公桌桌角"
+        },
+        {
+          "id": "customs-s2-5",
+          "position": {
+            "x": 78.64,
+            "y": 5.25,
+            "z": -157.85
+          },
+          "documentIds": [
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s2_new",
+          "note": "医疗楼（Crackhouse）二层图书馆书架上"
+        },
+        {
+          "id": "customs-s2-6",
+          "position": {
+            "x": 78.635,
+            "y": 5.224,
+            "z": -159.245
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s2_overlap",
+          "note": "医疗楼（Crackhouse）二层图书馆箱子旁地面"
+        },
+        {
+          "id": "customs-s2-7",
+          "position": {
+            "x": 317.568,
+            "y": 2.306,
+            "z": -186.194
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s2_overlap",
+          "note": "老加油站办公桌桌面上"
+        },
+        {
+          "id": "customs-s2-8",
+          "position": {
+            "x": 227.169,
+            "y": 2.891,
+            "z": 161.088
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s2_overlap",
+          "note": "两层宿舍 212 房间床底地面"
+        },
+        {
+          "id": "customs-s2-9",
           "position": {
             "x": 78.537,
             "y": 4.984,
             "z": -164.523
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s2_overlap",
+          "note": "医疗楼（Crackhouse）二层图书馆窗下小柜旁"
         },
         {
-          "id": "customs-22",
+          "id": "customs-s2-10",
+          "position": {
+            "x": 78.59,
+            "y": 5.1,
+            "z": -161.88
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s2_new",
+          "note": "医疗楼（Crackhouse）二层图书馆中层书架"
+        },
+        {
+          "id": "customs-s2-11",
+          "position": {
+            "x": 77.669,
+            "y": 5.458,
+            "z": -154.577
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s2_overlap",
+          "note": "医疗楼（Crackhouse）二层图书馆后墙书架"
+        },
+        {
+          "id": "customs-s2-12",
+          "position": {
+            "x": -204.009,
+            "y": 7.849,
+            "z": -109.545
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s2_overlap",
+          "note": "红厂（Big Red）二层 Tarcone 办公室角落电脑桌"
+        },
+        {
+          "id": "customs-s2-13",
+          "position": {
+            "x": 90.379,
+            "y": 8.12,
+            "z": -59.921
+          },
+          "documentIds": [
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s2_overlap",
+          "note": "锅炉厂房上层公司主管上锁办公室，靠窗书架中层右侧"
+        },
+        {
+          "id": "customs-s2-14",
+          "position": {
+            "x": 106.355,
+            "y": 2.622,
+            "z": -87.035
+          },
+          "documentIds": [
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s2_overlap",
+          "note": "修车厂（Repair Shop）工作桌上"
+        },
+        {
+          "id": "customs-s1-3",
+          "position": {
+            "x": -205.275,
+            "y": 2.513,
+            "z": -32.772
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "customs-s1-4",
+          "position": {
+            "x": 90.152,
+            "y": 8.195,
+            "z": -54.084
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "customs-s1-5",
+          "position": {
+            "x": 203.43,
+            "y": 2.513,
+            "z": -121.9
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "customs-s1-6",
+          "position": {
+            "x": 464.27,
+            "y": 3.507,
+            "z": -62.709
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "customs-s1-7",
+          "position": {
+            "x": 64.258,
+            "y": 2.376,
+            "z": -106.896
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "customs-s1-8",
+          "position": {
+            "x": 68.326,
+            "y": 8.815,
+            "z": -63.543
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "customs-s1-11",
+          "position": {
+            "x": 264.694,
+            "y": 13.652,
+            "z": -75.73
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "customs-s1-12",
+          "position": {
+            "x": 224.079,
+            "y": 0.978,
+            "z": 140.917
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "customs-s1-13",
+          "position": {
+            "x": 170.985,
+            "y": 6.541,
+            "z": 154.7
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "customs-s1-14",
+          "position": {
+            "x": 173.382,
+            "y": 3.503,
+            "z": 182.902
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67",
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "customs-s1-16",
+          "position": {
+            "x": -202.764,
+            "y": 7.371,
+            "z": -104.913
+          },
+          "documentIds": [
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "customs-s1-17",
+          "position": {
+            "x": -185.166,
+            "y": 1.759,
+            "z": -184.338
+          },
+          "documentIds": [
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "customs-s1-22",
           "position": {
             "x": 63.228,
             "y": 7.943,
             "z": -64.703
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "customs-23",
+          "id": "customs-s1-23",
           "position": {
             "x": 68.58,
             "y": 1.494,
             "z": -169.429
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "customs-24",
+          "id": "customs-s1-24",
           "position": {
             "x": 236.988,
             "y": 2.912,
             "z": 158.705
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "customs-25",
+          "id": "customs-s1-25",
           "position": {
             "x": 316.009,
             "y": 1.665,
             "z": -179.937
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "customs-26",
+          "id": "customs-s1-26",
           "position": {
             "x": 580.135,
             "y": 6.898,
             "z": -50.111
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "customs-27",
+          "id": "customs-s1-27",
           "position": {
             "x": 224.276,
             "y": 2.031,
             "z": 138.258
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "customs-28",
+          "id": "customs-s1-28",
           "position": {
             "x": 25.375,
             "y": 5.405,
             "z": -58.786
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         }
       ]
     },
@@ -691,334 +966,383 @@
       ],
       "spawns": [
         {
-          "id": "woods-1",
+          "id": "woods-s2-1",
           "position": {
-            "x": -274.568,
-            "y": 7.456,
-            "z": -405.073
+            "x": -460.48,
+            "y": 5,
+            "z": -351.52
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s2_new",
+          "note": "Scav 村庄南侧民宅地面、书架旁"
         },
         {
-          "id": "woods-2",
-          "position": {
-            "x": 295.201,
-            "y": 23.343,
-            "z": -506.864
-          },
-          "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
-        },
-        {
-          "id": "woods-3",
-          "position": {
-            "x": 371.645,
-            "y": -10.434,
-            "z": 122.86
-          },
-          "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
-        },
-        {
-          "id": "woods-4",
-          "position": {
-            "x": -46.053,
-            "y": 20.685,
-            "z": -251.741
-          },
-          "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
-        },
-        {
-          "id": "woods-5",
-          "position": {
-            "x": -248.667,
-            "y": 12.293,
-            "z": -24.455
-          },
-          "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
-        },
-        {
-          "id": "woods-6",
-          "position": {
-            "x": -153.068,
-            "y": 51.926,
-            "z": -275.218
-          },
-          "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
-        },
-        {
-          "id": "woods-7",
-          "position": {
-            "x": -475.173,
-            "y": 13.954,
-            "z": -178.176
-          },
-          "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
-        },
-        {
-          "id": "woods-8",
-          "position": {
-            "x": -675.621,
-            "y": 11.081,
-            "z": 132.787
-          },
-          "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
-        },
-        {
-          "id": "woods-9",
-          "position": {
-            "x": -210.476,
-            "y": -0.803,
-            "z": 217.724
-          },
-          "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
-        },
-        {
-          "id": "woods-10",
-          "position": {
-            "x": -1.62,
-            "y": -0.716,
-            "z": -81.385
-          },
-          "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
-        },
-        {
-          "id": "woods-11",
-          "position": {
-            "x": -54.908,
-            "y": 8.869,
-            "z": -501.345
-          },
-          "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
-        },
-        {
-          "id": "woods-12",
-          "position": {
-            "x": -128.821,
-            "y": 10.634,
-            "z": -689.115
-          },
-          "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
-        },
-        {
-          "id": "woods-13",
-          "position": {
-            "x": 140.772,
-            "y": 27.903,
-            "z": -725.739
-          },
-          "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
-        },
-        {
-          "id": "woods-14",
-          "position": {
-            "x": 226.69,
-            "y": 25.482,
-            "z": -712.236
-          },
-          "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
-        },
-        {
-          "id": "woods-15",
-          "position": {
-            "x": -459.04,
-            "y": 15.535,
-            "z": -364.489
-          },
-          "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
-        },
-        {
-          "id": "woods-16",
-          "position": {
-            "x": 280.042,
-            "y": 23.452,
-            "z": -434.161
-          },
-          "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
-        },
-        {
-          "id": "woods-17",
-          "position": {
-            "x": -201.935,
-            "y": -1.737,
-            "z": 232.115
-          },
-          "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
-        },
-        {
-          "id": "woods-18",
-          "position": {
-            "x": -544.892,
-            "y": 18.915,
-            "z": -199.924
-          },
-          "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
-        },
-        {
-          "id": "woods-19",
-          "position": {
-            "x": -512.709,
-            "y": 16.949,
-            "z": -177.957
-          },
-          "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
-        },
-        {
-          "id": "woods-20",
-          "position": {
-            "x": -456.036,
-            "y": 15.954,
-            "z": -366.536
-          },
-          "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
-        },
-        {
-          "id": "woods-21",
-          "position": {
-            "x": -513.044,
-            "y": 19.167,
-            "z": -394.168
-          },
-          "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
-        },
-        {
-          "id": "woods-22",
-          "position": {
-            "x": 270.319,
-            "y": 23.149,
-            "z": -439.882
-          },
-          "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
-        },
-        {
-          "id": "woods-23",
-          "position": {
-            "x": 284.057,
-            "y": 23.642,
-            "z": -517.192
-          },
-          "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
-        },
-        {
-          "id": "woods-24",
-          "position": {
-            "x": 272.19,
-            "y": 23.949,
-            "z": -511.402
-          },
-          "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
-        },
-        {
-          "id": "woods-25",
-          "position": {
-            "x": 241.46,
-            "y": -1.794,
-            "z": -80.686
-          },
-          "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
-        },
-        {
-          "id": "woods-26",
-          "position": {
-            "x": 238.563,
-            "y": -0.88,
-            "z": -71.043
-          },
-          "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
-        },
-        {
-          "id": "woods-27",
-          "position": {
-            "x": 58.347,
-            "y": -1.729,
-            "z": -51.006
-          },
-          "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
-        },
-        {
-          "id": "woods-28",
-          "position": {
-            "x": -26.999,
-            "y": -2.322,
-            "z": 47.45
-          },
-          "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
-        },
-        {
-          "id": "woods-29",
-          "position": {
-            "x": -189.846,
-            "y": -1.865,
-            "z": 208.396
-          },
-          "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
-        },
-        {
-          "id": "woods-30",
+          "id": "woods-s2-2",
           "position": {
             "x": 310.065,
             "y": 23.208,
             "z": -462.871
           },
           "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s2_overlap",
+          "note": "USEC 营地长帐篷内行军床旁地面"
+        },
+        {
+          "id": "woods-s2-3",
+          "position": {
+            "x": 280.042,
+            "y": 23.452,
+            "z": -434.161
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s2_overlap",
+          "note": "USEC 营地天幕下白色椅子上"
+        },
+        {
+          "id": "woods-s2-4",
+          "position": {
+            "x": 270.319,
+            "y": 23.149,
+            "z": -439.882
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s2_overlap",
+          "note": "USEC 营地塑料托盘上的睡袋内"
+        },
+        {
+          "id": "woods-s2-5",
+          "position": {
+            "x": 241.46,
+            "y": -1.794,
+            "z": -80.686
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s2_overlap",
+          "note": "检查站后方移动厕所内地面"
+        },
+        {
+          "id": "woods-s2-6",
+          "position": {
+            "x": -475.173,
+            "y": 13.954,
+            "z": -178.176
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s2_overlap",
+          "note": "老锯木厂独立铁皮宿舍室内地面"
+        },
+        {
+          "id": "woods-s2-7",
+          "position": {
+            "x": -26.999,
+            "y": -2.322,
+            "z": 47.45
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s2_overlap",
+          "note": "伐木场小木屋文件柜顶上"
+        },
+        {
+          "id": "woods-s1-1",
+          "position": {
+            "x": -274.568,
+            "y": 7.456,
+            "z": -405.073
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-2",
+          "position": {
+            "x": 295.201,
+            "y": 23.343,
+            "z": -506.864
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-3",
+          "position": {
+            "x": 371.645,
+            "y": -10.434,
+            "z": 122.86
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-4",
+          "position": {
+            "x": -46.053,
+            "y": 20.685,
+            "z": -251.741
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-5",
+          "position": {
+            "x": -248.667,
+            "y": 12.293,
+            "z": -24.455
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-6",
+          "position": {
+            "x": -153.068,
+            "y": 51.926,
+            "z": -275.218
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-8",
+          "position": {
+            "x": -675.621,
+            "y": 11.081,
+            "z": 132.787
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-9",
+          "position": {
+            "x": -210.476,
+            "y": -0.803,
+            "z": 217.724
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-10",
+          "position": {
+            "x": -1.62,
+            "y": -0.716,
+            "z": -81.385
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-11",
+          "position": {
+            "x": -54.908,
+            "y": 8.869,
+            "z": -501.345
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-12",
+          "position": {
+            "x": -128.821,
+            "y": 10.634,
+            "z": -689.115
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-13",
+          "position": {
+            "x": 140.772,
+            "y": 27.903,
+            "z": -725.739
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-14",
+          "position": {
+            "x": 226.69,
+            "y": 25.482,
+            "z": -712.236
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-15",
+          "position": {
+            "x": -459.04,
+            "y": 15.535,
+            "z": -364.489
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-17",
+          "position": {
+            "x": -201.935,
+            "y": -1.737,
+            "z": 232.115
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-18",
+          "position": {
+            "x": -544.892,
+            "y": 18.915,
+            "z": -199.924
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-19",
+          "position": {
+            "x": -512.709,
+            "y": 16.949,
+            "z": -177.957
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-20",
+          "position": {
+            "x": -456.036,
+            "y": 15.954,
+            "z": -366.536
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-21",
+          "position": {
+            "x": -513.044,
+            "y": 19.167,
+            "z": -394.168
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-23",
+          "position": {
+            "x": 284.057,
+            "y": 23.642,
+            "z": -517.192
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-24",
+          "position": {
+            "x": 272.19,
+            "y": 23.949,
+            "z": -511.402
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-26",
+          "position": {
+            "x": 238.563,
+            "y": -0.88,
+            "z": -71.043
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-27",
+          "position": {
+            "x": 58.347,
+            "y": -1.729,
+            "z": -51.006
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "woods-s1-29",
+          "position": {
+            "x": -189.846,
+            "y": -1.865,
+            "z": 208.396
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
         }
       ]
     },
@@ -1028,346 +1352,416 @@
       ],
       "spawns": [
         {
-          "id": "lighthouse-1",
+          "id": "lighthouse-s2-1",
+          "position": {
+            "x": 100.54,
+            "y": 15,
+            "z": -792.83
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s2_new",
+          "note": "通往北部 UN 路障撤离点与火车站上坡拐角处的 UNTAR 营地箱子上"
+        },
+        {
+          "id": "lighthouse-s2-2",
+          "position": {
+            "x": 91.25,
+            "y": 15,
+            "z": -770.06
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s2_new",
+          "note": "通往火车站与北部 UN 路障路口拐角弹药箱上"
+        },
+        {
+          "id": "lighthouse-s2-3",
+          "position": {
+            "x": -34.96,
+            "y": 15,
+            "z": -294.29
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s2_new",
+          "note": "主路第二个 UNTAR 帐篷左侧 UNTAR 物资箱上"
+        },
+        {
+          "id": "lighthouse-s1-1",
           "position": {
             "x": -72.162,
             "y": 10.098,
             "z": -279.417
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-2",
+          "id": "lighthouse-s1-2",
           "position": {
             "x": 133.929,
             "y": 6.254,
             "z": 290.776
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-3",
+          "id": "lighthouse-s1-3",
           "position": {
             "x": -67.088,
             "y": 28.45,
             "z": 109.634
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-4",
+          "id": "lighthouse-s1-4",
           "position": {
             "x": -119.324,
             "y": 39.893,
             "z": 94.203
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-5",
+          "id": "lighthouse-s1-5",
           "position": {
             "x": -84.679,
             "y": 24.456,
             "z": -71.46
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-6",
+          "id": "lighthouse-s1-6",
           "position": {
             "x": -81.386,
             "y": 19.132,
             "z": -84.404
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-7",
+          "id": "lighthouse-s1-7",
           "position": {
             "x": -60.662,
             "y": 20.334,
             "z": -130.275
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-8",
+          "id": "lighthouse-s1-8",
           "position": {
             "x": -188.792,
             "y": 13.58,
             "z": -199.308
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-9",
+          "id": "lighthouse-s1-9",
           "position": {
             "x": -95.052,
             "y": 14.553,
             "z": -741.944
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-10",
+          "id": "lighthouse-s1-10",
           "position": {
             "x": -175.281,
             "y": 8.732,
             "z": -650.859
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-11",
+          "id": "lighthouse-s1-11",
           "position": {
             "x": -172.074,
             "y": 5.646,
             "z": -497.346
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-12",
+          "id": "lighthouse-s1-12",
           "position": {
             "x": -100.088,
             "y": 0.761,
             "z": -492.193
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-13",
+          "id": "lighthouse-s1-13",
           "position": {
             "x": 48.193,
             "y": 6.279,
             "z": -551.917
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-14",
+          "id": "lighthouse-s1-14",
           "position": {
             "x": 33.9,
             "y": 12.203,
             "z": -849.272
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-15",
+          "id": "lighthouse-s1-15",
           "position": {
             "x": 135.927,
             "y": 3.789,
             "z": -187.394
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e",
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7f459cabf487f9259ad",
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-16",
+          "id": "lighthouse-s1-16",
           "position": {
             "x": 53.197,
             "y": 8.841,
             "z": -638.142
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-17",
+          "id": "lighthouse-s1-17",
           "position": {
             "x": -75.044,
             "y": 9.376,
             "z": -295.701
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-18",
+          "id": "lighthouse-s1-18",
           "position": {
             "x": 127.729,
             "y": 6.497,
             "z": 289.512
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-19",
+          "id": "lighthouse-s1-19",
           "position": {
             "x": -64.741,
             "y": 27.671,
             "z": 112.904
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-20",
+          "id": "lighthouse-s1-20",
           "position": {
             "x": -121.771,
             "y": 39.879,
             "z": 103.747
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-21",
+          "id": "lighthouse-s1-21",
           "position": {
             "x": -122.278,
             "y": 40.992,
             "z": 82.097
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-22",
+          "id": "lighthouse-s1-22",
           "position": {
             "x": -117.91,
             "y": 21.87,
             "z": -21.249
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-23",
+          "id": "lighthouse-s1-23",
           "position": {
             "x": -85.92,
             "y": 22.603,
             "z": -74.232
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-24",
+          "id": "lighthouse-s1-24",
           "position": {
             "x": -186.245,
             "y": 16.214,
             "z": -211.221
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-25",
+          "id": "lighthouse-s1-25",
           "position": {
             "x": -65.759,
             "y": 5.825,
             "z": -734.386
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-26",
+          "id": "lighthouse-s1-26",
           "position": {
             "x": -178.775,
             "y": 8.207,
             "z": -649.131
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-27",
+          "id": "lighthouse-s1-27",
           "position": {
             "x": -92.544,
             "y": 1.021,
             "z": -489.82
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-28",
+          "id": "lighthouse-s1-28",
           "position": {
             "x": 52.606,
             "y": 5.58,
             "z": -553.584
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-29",
+          "id": "lighthouse-s1-29",
           "position": {
             "x": 34.547,
             "y": 12.999,
             "z": -845.737
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-30",
+          "id": "lighthouse-s1-30",
           "position": {
             "x": 142.887,
             "y": 3.79,
             "z": -130.939
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "lighthouse-31",
+          "id": "lighthouse-s1-31",
           "position": {
             "x": 50.165,
             "y": 9.106,
             "z": -637.138
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
         }
       ]
     },
@@ -1377,334 +1771,507 @@
       ],
       "spawns": [
         {
-          "id": "shoreline-1",
+          "id": "shoreline-s2-1",
+          "position": {
+            "x": -159.11,
+            "y": -3.5,
+            "z": -123.61
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s2_new",
+          "note": "疗养院后方新 UNTAR 营地餐桌旁箱子上"
+        },
+        {
+          "id": "shoreline-s2-2",
+          "position": {
+            "x": -150.82,
+            "y": -3.5,
+            "z": -161.1
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s2_new",
+          "note": "疗养院后方 UNTAR 帐篷背后箱子夹缝间"
+        },
+        {
+          "id": "shoreline-s2-3",
+          "position": {
+            "x": -851.66,
+            "y": -15,
+            "z": 1.47
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s2_new",
+          "note": "通往海关撤离点 UN 检查站闸门左侧木箱上"
+        },
+        {
+          "id": "shoreline-s2-4",
+          "position": {
+            "x": -599.83,
+            "y": -15,
+            "z": 473.63
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s2_new",
+          "note": "沿海工地 UNTAR 卡车车尾处"
+        },
+        {
+          "id": "shoreline-s2-5",
+          "position": {
+            "x": 182.7,
+            "y": -15,
+            "z": 284.97
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s2_new",
+          "note": "岩壁斜坡前沙袋旁的 UNTAR 哨所桌子上"
+        },
+        {
+          "id": "shoreline-s2-6",
+          "position": {
+            "x": 269.09,
+            "y": -15,
+            "z": 295.74
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s2_new",
+          "note": "检查站旁临时棚内物资箱上"
+        },
+        {
+          "id": "shoreline-s2-7",
+          "position": {
+            "x": -505.12,
+            "y": -15,
+            "z": 251.04
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s2_new",
+          "note": "气象雷达站帐篷内弹药箱上"
+        },
+        {
+          "id": "shoreline-s2-8",
+          "position": {
+            "x": -170.24,
+            "y": -3.5,
+            "z": -148.38
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s2_new",
+          "note": "疗养院后方大帐篷内椅子上"
+        },
+        {
+          "id": "shoreline-s2-9",
+          "position": {
+            "x": -115.18,
+            "y": -3.5,
+            "z": -19.37
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s2_new",
+          "note": "疗养院南侧公交站附近 UNTAR 遮雨棚下桌子上"
+        },
+        {
+          "id": "shoreline-s2-10",
+          "position": {
+            "x": -162.3,
+            "y": -3.5,
+            "z": -154.43
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s2_new",
+          "note": "疗养院后方 UNTAR 营地蓝色帐篷旁桌子上"
+        },
+        {
+          "id": "shoreline-s2-11",
+          "position": {
+            "x": -219.08,
+            "y": -15,
+            "z": 198.4
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s2_new",
+          "note": "水电站建筑西南角大型断路器旁长椅上"
+        },
+        {
+          "id": "shoreline-s1-1",
           "position": {
             "x": -312.038,
             "y": 0.177,
             "z": -77.923
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-2",
+          "id": "shoreline-s1-2",
           "position": {
             "x": -536.442,
             "y": -17.173,
             "z": -336.176
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-3",
+          "id": "shoreline-s1-3",
           "position": {
             "x": -212.29,
             "y": -17.228,
             "z": 19.796
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-4",
+          "id": "shoreline-s1-4",
           "position": {
             "x": -241.172,
             "y": -40.192,
             "z": 203.333
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-5",
+          "id": "shoreline-s1-5",
           "position": {
             "x": -183.001,
             "y": -54.87,
             "z": 376.339
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-6",
+          "id": "shoreline-s1-6",
           "position": {
             "x": -511.193,
             "y": -13.631,
             "z": 263.981
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-7",
+          "id": "shoreline-s1-7",
           "position": {
             "x": -274.281,
             "y": -0.284,
             "z": -140.296
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-8",
+          "id": "shoreline-s1-8",
           "position": {
             "x": -219.125,
             "y": -0.823,
             "z": -87.037
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-9",
+          "id": "shoreline-s1-9",
           "position": {
             "x": -181.014,
             "y": 2.096,
             "z": -80.392
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-10",
+          "id": "shoreline-s1-10",
           "position": {
             "x": 93.597,
             "y": -47.491,
             "z": 116.553
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-11",
+          "id": "shoreline-s1-11",
           "position": {
             "x": 412.844,
             "y": -54.07,
             "z": 160.932
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-12",
+          "id": "shoreline-s1-12",
           "position": {
             "x": -318.987,
             "y": -60.631,
             "z": 483.07
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-13",
+          "id": "shoreline-s1-13",
           "position": {
             "x": -707.488,
             "y": -26.554,
             "z": 96.733
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-14",
+          "id": "shoreline-s1-14",
           "position": {
             "x": -627.602,
             "y": -25.827,
             "z": -232.543
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-15",
+          "id": "shoreline-s1-15",
           "position": {
             "x": -270.354,
             "y": 2.573,
             "z": -102.663
           },
           "documentIds": [
-            "6a31830dde69ceafd805afa0"
-          ]
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-16",
+          "id": "shoreline-s1-16",
           "position": {
             "x": -196.972,
             "y": -0.28,
             "z": -77.005
           },
           "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-17",
+          "id": "shoreline-s1-17",
           "position": {
             "x": 97.793,
             "y": -48.144,
             "z": 97.177
           },
           "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-18",
+          "id": "shoreline-s1-18",
           "position": {
             "x": -319.39,
             "y": -61.89,
             "z": 496.452
           },
           "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-19",
+          "id": "shoreline-s1-19",
           "position": {
             "x": -180.717,
             "y": -54.724,
             "z": 374.104
           },
           "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-20",
+          "id": "shoreline-s1-20",
           "position": {
             "x": -707.731,
             "y": -26.548,
             "z": 99.081
           },
           "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-21",
+          "id": "shoreline-s1-21",
           "position": {
             "x": 279.465,
             "y": -54.959,
             "z": 180.732
           },
           "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-22",
+          "id": "shoreline-s1-22",
           "position": {
             "x": -239.008,
             "y": -0.778,
             "z": -146.895
           },
           "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-23",
+          "id": "shoreline-s1-23",
           "position": {
             "x": -348.041,
             "y": 2.463,
             "z": -89.67
           },
           "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-24",
+          "id": "shoreline-s1-24",
           "position": {
             "x": -328.97,
             "y": -0.164,
             "z": -89.186
           },
           "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-25",
+          "id": "shoreline-s1-25",
           "position": {
             "x": -612.591,
             "y": -29.378,
             "z": -180.023
           },
           "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-26",
+          "id": "shoreline-s1-26",
           "position": {
             "x": -520.237,
             "y": -15.876,
             "z": -340.097
           },
           "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-27",
+          "id": "shoreline-s1-27",
           "position": {
             "x": -512.655,
             "y": -21.762,
             "z": 236.524
           },
           "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-28",
+          "id": "shoreline-s1-28",
           "position": {
             "x": -135.744,
             "y": -21.079,
             "z": -14.637
           },
           "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-29",
+          "id": "shoreline-s1-29",
           "position": {
             "x": 441.97,
             "y": -53.262,
             "z": 154.013
           },
           "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "shoreline-30",
+          "id": "shoreline-s1-30",
           "position": {
             "x": -231.254,
             "y": 2.863,
             "z": -102.677
           },
           "documentIds": [
-            "6a31828557705071410ca00e"
-          ]
+            "6aede7f7493dd60fdd6aec84"
+          ],
+          "status": "s1_legacy"
         }
       ]
     },
@@ -1714,346 +2281,382 @@
       ],
       "spawns": [
         {
-          "id": "reserve-1",
-          "position": {
-            "x": 80.653,
-            "y": -0.992,
-            "z": -13.668
-          },
-          "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
-        },
-        {
-          "id": "reserve-2",
-          "position": {
-            "x": -159.575,
-            "y": -2.492,
-            "z": 0.251
-          },
-          "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
-        },
-        {
-          "id": "reserve-3",
-          "position": {
-            "x": -127.835,
-            "y": -8.551,
-            "z": -22.563
-          },
-          "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
-        },
-        {
-          "id": "reserve-4",
-          "position": {
-            "x": 60.913,
-            "y": -4.171,
-            "z": -114.945
-          },
-          "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
-        },
-        {
-          "id": "reserve-5",
-          "position": {
-            "x": 27.885,
-            "y": -5.057,
-            "z": -94.017
-          },
-          "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
-        },
-        {
-          "id": "reserve-6",
-          "position": {
-            "x": -41.855,
-            "y": 19.68,
-            "z": 174.125
-          },
-          "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
-        },
-        {
-          "id": "reserve-7",
+          "id": "reserve-s2-1",
           "position": {
             "x": 147.951,
             "y": -6.029,
             "z": -234.937
           },
           "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s2_overlap",
+          "note": "营房最深处左侧小办公室，右侧货架最底层"
         },
         {
-          "id": "reserve-8",
-          "position": {
-            "x": 60.077,
-            "y": -5.609,
-            "z": 102.996
-          },
-          "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
-        },
-        {
-          "id": "reserve-9",
-          "position": {
-            "x": -4.085,
-            "y": 22.644,
-            "z": 176.191
-          },
-          "documentIds": [
-            "6a317b9692cfdcddcb02a58e",
-            "6a3181f178450ec91c0ea1aa"
-          ]
-        },
-        {
-          "id": "reserve-10",
-          "position": {
-            "x": -16.144,
-            "y": 23.271,
-            "z": 177.461
-          },
-          "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
-        },
-        {
-          "id": "reserve-11",
-          "position": {
-            "x": -10.164,
-            "y": 23.378,
-            "z": 195.561
-          },
-          "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
-        },
-        {
-          "id": "reserve-12",
-          "position": {
-            "x": -42.898,
-            "y": -13.922,
-            "z": 133.715
-          },
-          "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
-        },
-        {
-          "id": "reserve-13",
-          "position": {
-            "x": -122.115,
-            "y": 2.389,
-            "z": 93.528
-          },
-          "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
-        },
-        {
-          "id": "reserve-14",
-          "position": {
-            "x": -161.031,
-            "y": 0.296,
-            "z": 68.398
-          },
-          "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
-        },
-        {
-          "id": "reserve-15",
-          "position": {
-            "x": -164.698,
-            "y": 0.285,
-            "z": 35.848
-          },
-          "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
-        },
-        {
-          "id": "reserve-16",
-          "position": {
-            "x": 14.911,
-            "y": 0.274,
-            "z": -29.419
-          },
-          "documentIds": [
-            "6a317b9692cfdcddcb02a58e"
-          ]
-        },
-        {
-          "id": "reserve-17",
+          "id": "reserve-s2-2",
           "position": {
             "x": 77.48,
             "y": -0.67,
             "z": -18.13
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s2_overlap",
+          "note": "白马楼（White Knight）三层电脑桌内"
         },
         {
-          "id": "reserve-18",
+          "id": "reserve-s2-3",
+          "position": {
+            "x": -4.085,
+            "y": 22.644,
+            "z": 176.191
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s2_overlap",
+          "note": "穹顶 RB-KORL 房间书架倒数第二层"
+        },
+        {
+          "id": "reserve-s2-4",
+          "position": {
+            "x": -16.144,
+            "y": 23.271,
+            "z": 177.461
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s2_overlap",
+          "note": "穹顶 RB-RLSA 房间靠窗书桌上"
+        },
+        {
+          "id": "reserve-s2-5",
+          "position": {
+            "x": -10.164,
+            "y": 23.378,
+            "z": 195.561
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s2_overlap",
+          "note": "穹顶 RB-RS 房间倒扣椅子旁书桌上"
+        },
+        {
+          "id": "reserve-s2-6",
+          "position": {
+            "x": -122.115,
+            "y": 2.389,
+            "z": 93.528
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s2_overlap",
+          "note": "白兵楼（White Pawn）军械室隔壁房间，绿色文件夹下地面"
+        },
+        {
+          "id": "reserve-s1-1",
+          "position": {
+            "x": 80.653,
+            "y": -0.992,
+            "z": -13.668
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "reserve-s1-2",
+          "position": {
+            "x": -159.575,
+            "y": -2.492,
+            "z": 0.251
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "reserve-s1-3",
+          "position": {
+            "x": -127.835,
+            "y": -8.551,
+            "z": -22.563
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "reserve-s1-4",
+          "position": {
+            "x": 60.913,
+            "y": -4.171,
+            "z": -114.945
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "reserve-s1-5",
+          "position": {
+            "x": 27.885,
+            "y": -5.057,
+            "z": -94.017
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "reserve-s1-6",
+          "position": {
+            "x": -41.855,
+            "y": 19.68,
+            "z": 174.125
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "reserve-s1-8",
+          "position": {
+            "x": 60.077,
+            "y": -5.609,
+            "z": 102.996
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "reserve-s1-12",
+          "position": {
+            "x": -42.898,
+            "y": -13.922,
+            "z": 133.715
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "reserve-s1-14",
+          "position": {
+            "x": -161.031,
+            "y": 0.296,
+            "z": 68.398
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "reserve-s1-15",
+          "position": {
+            "x": -164.698,
+            "y": 0.285,
+            "z": 35.848
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "reserve-s1-16",
+          "position": {
+            "x": 14.911,
+            "y": 0.274,
+            "z": -29.419
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "reserve-s1-18",
           "position": {
             "x": -163.567,
             "y": 2.909,
             "z": 31.309
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "reserve-19",
+          "id": "reserve-s1-19",
           "position": {
             "x": -154.953,
             "y": -3.201,
             "z": 72.992
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "reserve-20",
+          "id": "reserve-s1-20",
           "position": {
             "x": -123.09,
             "y": -2.768,
             "z": 95.75
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "reserve-21",
+          "id": "reserve-s1-21",
           "position": {
             "x": -86.863,
             "y": -2.807,
             "z": 82.855
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "reserve-22",
+          "id": "reserve-s1-22",
           "position": {
             "x": -116.083,
             "y": -14.507,
             "z": 33.149
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "reserve-23",
+          "id": "reserve-s1-23",
           "position": {
             "x": -108.028,
             "y": -14.322,
             "z": 17.446
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "reserve-24",
+          "id": "reserve-s1-24",
           "position": {
             "x": 58.42,
             "y": -5.586,
             "z": 99.27
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "reserve-25",
+          "id": "reserve-s1-25",
           "position": {
             "x": -14.824,
             "y": 22.581,
             "z": 172.238
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "reserve-26",
+          "id": "reserve-s1-26",
           "position": {
             "x": -43.367,
             "y": 18.783,
             "z": 185.675
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "reserve-27",
+          "id": "reserve-s1-27",
           "position": {
             "x": -54.391,
             "y": -0.492,
             "z": 37.109
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "reserve-28",
+          "id": "reserve-s1-28",
           "position": {
             "x": -61.609,
             "y": -0.493,
             "z": 13.29
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "reserve-29",
+          "id": "reserve-s1-29",
           "position": {
             "x": -129.032,
             "y": -2.427,
             "z": -16.583
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "reserve-30",
+          "id": "reserve-s1-30",
           "position": {
             "x": -173.378,
             "y": 0.414,
             "z": -10.607
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "reserve-31",
+          "id": "reserve-s1-31",
           "position": {
             "x": 13.586,
             "y": -0.01,
             "z": -27.373
           },
           "documentIds": [
-            "6a3181f178450ec91c0ea1aa"
-          ]
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s1_legacy"
         }
       ]
     },
@@ -2063,345 +2666,429 @@
       ],
       "spawns": [
         {
-          "id": "interchange-1",
+          "id": "interchange-s2-1",
+          "position": {
+            "x": 163.12,
+            "y": 22,
+            "z": -73.8
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_new",
+          "note": "ULTRA 商场正门前 UNTAR 帐篷内，盖有 UN 旗帜的箱子上"
+        },
+        {
+          "id": "interchange-s2-2",
+          "position": {
+            "x": -134.5,
+            "y": 22,
+            "z": 230.39
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s2_new",
+          "note": "商场南侧 UNTAR 营地帐篷床铺上"
+        },
+        {
+          "id": "interchange-s2-3",
+          "position": {
+            "x": -271.44,
+            "y": 22,
+            "z": 213.1
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67",
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_new",
+          "note": "十字路口附近绿色军用箱顶上"
+        },
+        {
+          "id": "interchange-s2-4",
+          "position": {
+            "x": 282.98,
+            "y": 22,
+            "z": 43.86
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_new",
+          "note": "高速路障处两个新 UNTAR 帐篷之间的桌面上"
+        },
+        {
+          "id": "interchange-s1-1",
           "position": {
             "x": 1.043,
             "y": 27.965,
             "z": -302.932
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-2",
+          "id": "interchange-s1-2",
           "position": {
             "x": -59.813,
             "y": 28.035,
             "z": -49.774
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-3",
+          "id": "interchange-s1-3",
           "position": {
             "x": -66.128,
             "y": 27.955,
             "z": 40.945
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-4",
+          "id": "interchange-s1-4",
           "position": {
             "x": -63.782,
             "y": 28.114,
             "z": 53.049
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-5",
+          "id": "interchange-s1-5",
           "position": {
             "x": 86.573,
             "y": 27.574,
             "z": 104.21
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-6",
+          "id": "interchange-s1-6",
           "position": {
             "x": 429.381,
             "y": 28.053,
             "z": 163.886
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-7",
+          "id": "interchange-s1-7",
           "position": {
             "x": 137.953,
             "y": 25.629,
             "z": 268.102
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-8",
+          "id": "interchange-s1-8",
           "position": {
             "x": -204.187,
             "y": 18.357,
             "z": -358.223
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-9",
+          "id": "interchange-s1-9",
           "position": {
             "x": -201.6,
             "y": 22.623,
             "z": -360.761
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-10",
+          "id": "interchange-s1-10",
           "position": {
             "x": -64.725,
             "y": 27.964,
             "z": -162.513
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-11",
+          "id": "interchange-s1-11",
           "position": {
             "x": -77.953,
             "y": 27.964,
             "z": -152.925
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-12",
+          "id": "interchange-s1-12",
           "position": {
             "x": -21.736,
             "y": 28.188,
             "z": -166.97
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-13",
+          "id": "interchange-s1-13",
           "position": {
             "x": 24.717,
             "y": 28.101,
             "z": -136.551
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-14",
+          "id": "interchange-s1-14",
           "position": {
             "x": 27.912,
             "y": 37.689,
             "z": -134.008
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-15",
+          "id": "interchange-s1-15",
           "position": {
             "x": -11.639,
             "y": 37.173,
             "z": -99.031
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-16",
+          "id": "interchange-s1-16",
           "position": {
             "x": 40.27,
             "y": 27.763,
             "z": -205.803
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-17",
+          "id": "interchange-s1-17",
           "position": {
             "x": -25.148,
             "y": 27.287,
             "z": -199.413
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-18",
+          "id": "interchange-s1-18",
           "position": {
             "x": -84.893,
             "y": 27.92,
             "z": 112.884
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-19",
+          "id": "interchange-s1-19",
           "position": {
             "x": -46.729,
             "y": 27.965,
             "z": 126.372
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-20",
+          "id": "interchange-s1-20",
           "position": {
             "x": 89.761,
             "y": 27.94,
             "z": 114.94
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-21",
+          "id": "interchange-s1-21",
           "position": {
             "x": 85.666,
             "y": 28.183,
             "z": 98.715
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-22",
+          "id": "interchange-s1-22",
           "position": {
             "x": 478.969,
             "y": 29.25,
             "z": 80.516
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-23",
+          "id": "interchange-s1-23",
           "position": {
             "x": -78.817,
             "y": 27.951,
             "z": -148.369
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-24",
+          "id": "interchange-s1-24",
           "position": {
             "x": -68.578,
             "y": 27.595,
             "z": -159.754
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-25",
+          "id": "interchange-s1-25",
           "position": {
             "x": -63.49,
             "y": 27.862,
             "z": -105.296
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-26",
+          "id": "interchange-s1-26",
           "position": {
             "x": 98.154,
             "y": 27.284,
             "z": -87.128
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-27",
+          "id": "interchange-s1-27",
           "position": {
             "x": 64.783,
             "y": 28.406,
             "z": -28.897
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-28",
+          "id": "interchange-s1-28",
           "position": {
             "x": -68.351,
             "y": 28.314,
             "z": 53.108
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-29",
+          "id": "interchange-s1-29",
           "position": {
             "x": -79.085,
             "y": 27.942,
             "z": 45.961
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-30",
+          "id": "interchange-s1-30",
           "position": {
             "x": -91.31,
             "y": 27.942,
             "z": 110.605
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "interchange-31",
+          "id": "interchange-s1-31",
           "position": {
             "x": 3.147,
             "y": 28.023,
             "z": -293.44
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         }
       ]
     },
@@ -2411,334 +3098,442 @@
       ],
       "spawns": [
         {
-          "id": "streets-of-tarkov-1",
+          "id": "streets-of-tarkov-s2-1",
+          "position": {
+            "x": -206.54,
+            "y": 3.5,
+            "z": 302.36
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s2_new",
+          "note": "休息室（Relax Room）后房右侧两把椅子处"
+        },
+        {
+          "id": "streets-of-tarkov-s2-2",
+          "position": {
+            "x": -209.63,
+            "y": 3.5,
+            "z": 295.19
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s2_new",
+          "note": "休息室（Relax Room）进门左侧椅子上"
+        },
+        {
+          "id": "streets-of-tarkov-s2-3",
+          "position": {
+            "x": -60.94,
+            "y": 3.5,
+            "z": 457.6
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s2_new",
+          "note": "不动产管理处（Real Estate）一层进门左侧房间桌上"
+        },
+        {
+          "id": "streets-of-tarkov-s2-4",
+          "position": {
+            "x": 143.99,
+            "y": 11.5,
+            "z": 454.46
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s2_new",
+          "note": "南部仓库（D3）上楼梯后小房间进门右侧纸箱顶上"
+        },
+        {
+          "id": "streets-of-tarkov-s2-5",
+          "position": {
+            "x": -60.94,
+            "y": 11.5,
+            "z": 457.6
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s2_new",
+          "note": "不动产管理处（Real Estate）二层未上锁房间内，后侧左边书桌上"
+        },
+        {
+          "id": "streets-of-tarkov-s2-6",
+          "position": {
+            "x": -70.15,
+            "y": 11.5,
+            "z": 457.77
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s2_new",
+          "note": "不动产管理处（Real Estate）二层走廊沙发上"
+        },
+        {
+          "id": "streets-of-tarkov-s1-1",
           "position": {
             "x": 220.723,
             "y": 9.559,
             "z": 397.415
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-2",
+          "id": "streets-of-tarkov-s1-2",
           "position": {
             "x": 129.25,
             "y": 4.047,
             "z": -55.803
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-3",
+          "id": "streets-of-tarkov-s1-3",
           "position": {
             "x": 168.818,
             "y": 1.65,
             "z": 165.299
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-4",
+          "id": "streets-of-tarkov-s1-4",
           "position": {
             "x": 158.945,
             "y": 1.484,
             "z": 149.495
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-5",
+          "id": "streets-of-tarkov-s1-5",
           "position": {
             "x": 71.846,
             "y": 1.135,
             "z": -23.613
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-6",
+          "id": "streets-of-tarkov-s1-6",
           "position": {
             "x": -163.534,
             "y": 6.95,
             "z": 228.012
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-7",
+          "id": "streets-of-tarkov-s1-7",
           "position": {
             "x": -181.961,
             "y": 3.579,
             "z": 220.931
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-8",
+          "id": "streets-of-tarkov-s1-8",
           "position": {
             "x": 146.793,
             "y": 3.194,
             "z": -17.515
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-9",
+          "id": "streets-of-tarkov-s1-9",
           "position": {
             "x": 60.075,
             "y": 1.22,
             "z": -62.516
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-10",
+          "id": "streets-of-tarkov-s1-10",
           "position": {
             "x": 54.803,
             "y": 1.03,
             "z": -72.554
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-11",
+          "id": "streets-of-tarkov-s1-11",
           "position": {
             "x": -41.512,
             "y": 6.389,
             "z": -45.617
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-12",
+          "id": "streets-of-tarkov-s1-12",
           "position": {
             "x": -88.756,
             "y": 5.855,
             "z": 72.109
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-13",
+          "id": "streets-of-tarkov-s1-13",
           "position": {
             "x": 139.718,
             "y": 4.721,
             "z": 355.094
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-14",
+          "id": "streets-of-tarkov-s1-14",
           "position": {
             "x": 136.639,
             "y": 6.667,
             "z": 370.818
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-15",
+          "id": "streets-of-tarkov-s1-15",
           "position": {
             "x": -31.395,
             "y": 7.516,
             "z": -113.871
           },
           "documentIds": [
-            "6a31807f17005505b70d5827"
-          ]
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-16",
+          "id": "streets-of-tarkov-s1-16",
           "position": {
             "x": 116.283,
             "y": 5.241,
             "z": -42.343
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-17",
+          "id": "streets-of-tarkov-s1-17",
           "position": {
             "x": 139.567,
             "y": 7.328,
             "z": 376.776
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-18",
+          "id": "streets-of-tarkov-s1-18",
           "position": {
             "x": 170.844,
             "y": 2.088,
             "z": 160.528
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-19",
+          "id": "streets-of-tarkov-s1-19",
           "position": {
             "x": 84.547,
             "y": 1.751,
             "z": -26.174
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-20",
+          "id": "streets-of-tarkov-s1-20",
           "position": {
             "x": -170.892,
             "y": 7.014,
             "z": 223.751
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-21",
+          "id": "streets-of-tarkov-s1-21",
           "position": {
             "x": 135.204,
             "y": -2.673,
             "z": 2.83
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-22",
+          "id": "streets-of-tarkov-s1-22",
           "position": {
             "x": 137.302,
             "y": 4.085,
             "z": -18.494
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-23",
+          "id": "streets-of-tarkov-s1-23",
           "position": {
             "x": 65.721,
             "y": 1.256,
             "z": -59.416
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-24",
+          "id": "streets-of-tarkov-s1-24",
           "position": {
             "x": 58.791,
             "y": 1.207,
             "z": -72.778
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-25",
+          "id": "streets-of-tarkov-s1-25",
           "position": {
             "x": -26.405,
             "y": 5.88,
             "z": -36.141
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-26",
+          "id": "streets-of-tarkov-s1-26",
           "position": {
             "x": -69.494,
             "y": 5.911,
             "z": 46.379
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-27",
+          "id": "streets-of-tarkov-s1-27",
           "position": {
             "x": 46.8,
             "y": 1.096,
             "z": 34.47
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-28",
+          "id": "streets-of-tarkov-s1-28",
           "position": {
             "x": -53.272,
             "y": 1.892,
             "z": 61.173
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-29",
+          "id": "streets-of-tarkov-s1-29",
           "position": {
             "x": 151.775,
             "y": 3.511,
             "z": 344.69
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "streets-of-tarkov-30",
+          "id": "streets-of-tarkov-s1-30",
           "position": {
             "x": -38.067,
             "y": 7.517,
             "z": -110.913
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         }
       ]
     },
@@ -2748,400 +3543,437 @@
       ],
       "spawns": [
         {
-          "id": "the-lab-1",
-          "position": {
-            "x": -131.957,
-            "y": 5.088,
-            "z": -377.934
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-2",
-          "position": {
-            "x": -86.691,
-            "y": 1.493,
-            "z": -432.886
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-3",
-          "position": {
-            "x": -109.142,
-            "y": 1.267,
-            "z": -443.7
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-4",
-          "position": {
-            "x": -128.619,
-            "y": 0.965,
-            "z": -392.697
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-5",
-          "position": {
-            "x": -139.641,
-            "y": 0.869,
-            "z": -389.392
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-6",
-          "position": {
-            "x": -125.765,
-            "y": 0.324,
-            "z": -352.36
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-7",
-          "position": {
-            "x": -230.216,
-            "y": 5.018,
-            "z": -345.019
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-8",
-          "position": {
-            "x": -233.613,
-            "y": 5.275,
-            "z": -312.345
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-9",
-          "position": {
-            "x": -183.696,
-            "y": 1.047,
-            "z": -362.996
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-10",
-          "position": {
-            "x": -114.4,
-            "y": 4.829,
-            "z": -364.459
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-11",
-          "position": {
-            "x": -124.056,
-            "y": 5.29,
-            "z": -393.868
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-12",
-          "position": {
-            "x": -139.765,
-            "y": 4.106,
-            "z": -388.849
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-13",
-          "position": {
-            "x": -122.677,
-            "y": 5.404,
-            "z": -397.779
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-14",
-          "position": {
-            "x": -134.921,
-            "y": 5.266,
-            "z": -407.738
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-15",
-          "position": {
-            "x": -134.579,
-            "y": 0.968,
-            "z": -410.855
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-16",
-          "position": {
-            "x": -138.181,
-            "y": 0.684,
-            "z": -401.666
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-17",
-          "position": {
-            "x": -133.684,
-            "y": 0.933,
-            "z": -397.665
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-18",
-          "position": {
-            "x": -121.861,
-            "y": 4.987,
-            "z": -360.918
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "the-lab-19",
-          "position": {
-            "x": -263.788,
-            "y": 0.622,
-            "z": -343.904
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "the-lab-20",
-          "position": {
-            "x": -163.132,
-            "y": 4.937,
-            "z": -347.642
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "the-lab-21",
-          "position": {
-            "x": -171.878,
-            "y": 1.08,
-            "z": -344.869
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "the-lab-22",
-          "position": {
-            "x": -216.033,
-            "y": 4.893,
-            "z": -382.15
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "the-lab-23",
-          "position": {
-            "x": -244.068,
-            "y": 5.013,
-            "z": -382.464
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "the-lab-24",
-          "position": {
-            "x": -225.92,
-            "y": 4.702,
-            "z": -308.566
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "the-lab-25",
-          "position": {
-            "x": -139.449,
-            "y": 5.177,
-            "z": -283.299
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "the-lab-26",
-          "position": {
-            "x": -171.468,
-            "y": 5.073,
-            "z": -285.034
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "the-lab-27",
-          "position": {
-            "x": -119.291,
-            "y": 0.908,
-            "z": -445.157
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "the-lab-28",
-          "position": {
-            "x": -265.668,
-            "y": 5.241,
-            "z": -369.381
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "the-lab-29",
+          "id": "the-lab-s2-1",
           "position": {
             "x": -252.204,
             "y": 5.019,
             "z": -367.715
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s2_overlap",
+          "note": "二层拐角办公室内货架上"
         },
         {
-          "id": "the-lab-30",
+          "id": "the-lab-s1-1",
+          "position": {
+            "x": -131.957,
+            "y": 5.088,
+            "z": -377.934
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-2",
+          "position": {
+            "x": -86.691,
+            "y": 1.493,
+            "z": -432.886
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-3",
+          "position": {
+            "x": -109.142,
+            "y": 1.267,
+            "z": -443.7
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-4",
+          "position": {
+            "x": -128.619,
+            "y": 0.965,
+            "z": -392.697
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-5",
+          "position": {
+            "x": -139.641,
+            "y": 0.869,
+            "z": -389.392
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-6",
+          "position": {
+            "x": -125.765,
+            "y": 0.324,
+            "z": -352.36
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-7",
+          "position": {
+            "x": -230.216,
+            "y": 5.018,
+            "z": -345.019
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-8",
+          "position": {
+            "x": -233.613,
+            "y": 5.275,
+            "z": -312.345
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-9",
+          "position": {
+            "x": -183.696,
+            "y": 1.047,
+            "z": -362.996
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-10",
+          "position": {
+            "x": -114.4,
+            "y": 4.829,
+            "z": -364.459
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-11",
+          "position": {
+            "x": -124.056,
+            "y": 5.29,
+            "z": -393.868
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-12",
+          "position": {
+            "x": -139.765,
+            "y": 4.106,
+            "z": -388.849
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-13",
+          "position": {
+            "x": -122.677,
+            "y": 5.404,
+            "z": -397.779
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-14",
+          "position": {
+            "x": -134.921,
+            "y": 5.266,
+            "z": -407.738
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-15",
+          "position": {
+            "x": -134.579,
+            "y": 0.968,
+            "z": -410.855
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-16",
+          "position": {
+            "x": -138.181,
+            "y": 0.684,
+            "z": -401.666
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-17",
+          "position": {
+            "x": -133.684,
+            "y": 0.933,
+            "z": -397.665
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-18",
+          "position": {
+            "x": -121.861,
+            "y": 4.987,
+            "z": -360.918
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-19",
+          "position": {
+            "x": -263.788,
+            "y": 0.622,
+            "z": -343.904
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-20",
+          "position": {
+            "x": -163.132,
+            "y": 4.937,
+            "z": -347.642
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-21",
+          "position": {
+            "x": -171.878,
+            "y": 1.08,
+            "z": -344.869
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-22",
+          "position": {
+            "x": -216.033,
+            "y": 4.893,
+            "z": -382.15
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-23",
+          "position": {
+            "x": -244.068,
+            "y": 5.013,
+            "z": -382.464
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-24",
+          "position": {
+            "x": -225.92,
+            "y": 4.702,
+            "z": -308.566
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-25",
+          "position": {
+            "x": -139.449,
+            "y": 5.177,
+            "z": -283.299
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-26",
+          "position": {
+            "x": -171.468,
+            "y": 5.073,
+            "z": -285.034
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-27",
+          "position": {
+            "x": -119.291,
+            "y": 0.908,
+            "z": -445.157
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-28",
+          "position": {
+            "x": -265.668,
+            "y": 5.241,
+            "z": -369.381
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "the-lab-s1-30",
           "position": {
             "x": -268.738,
             "y": 4.958,
             "z": -326.098
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-lab-31",
+          "id": "the-lab-s1-31",
           "position": {
             "x": -193.755,
             "y": 4.974,
             "z": -401.765
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-lab-32",
+          "id": "the-lab-s1-32",
           "position": {
             "x": -187.352,
             "y": 4.666,
             "z": -407.278
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-lab-33",
+          "id": "the-lab-s1-33",
           "position": {
             "x": -142.739,
             "y": 4.722,
             "z": -409.538
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-lab-34",
+          "id": "the-lab-s1-34",
           "position": {
             "x": -148.827,
             "y": 5.163,
             "z": -393.606
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-lab-35",
+          "id": "the-lab-s1-35",
           "position": {
             "x": -172.529,
             "y": 4.641,
             "z": -342.282
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-lab-36",
+          "id": "the-lab-s1-36",
           "position": {
             "x": -230.485,
             "y": 4.848,
             "z": -341.365
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         }
       ]
     },
@@ -3152,334 +3984,522 @@
       ],
       "spawns": [
         {
-          "id": "ground-zero-1",
+          "id": "ground-zero-s2-1",
           "position": {
-            "x": -4.881,
-            "y": 30.101,
-            "z": 62.842
+            "x": 125.17,
+            "y": 24,
+            "z": 292.41
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s2_new",
+          "note": "Capital Insight 大楼休息室椅子上"
         },
         {
-          "id": "ground-zero-2",
+          "id": "ground-zero-s2-2",
           "position": {
-            "x": 49.551,
-            "y": 23.379,
-            "z": 252.44
+            "x": 60.66,
+            "y": 31.6,
+            "z": 140.55
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s2_new",
+          "note": "Empire / Tarbank 二层靠窗小柜后地面"
         },
         {
-          "id": "ground-zero-3",
+          "id": "ground-zero-s2-3",
           "position": {
-            "x": 81.256,
-            "y": 23.347,
-            "z": 129.995
+            "x": 58.36,
+            "y": 31.6,
+            "z": 136.2
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966",
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s2_new",
+          "note": "Empire / Tarbank 二层办公桌旁纸箱上"
         },
         {
-          "id": "ground-zero-4",
+          "id": "ground-zero-s2-4",
           "position": {
-            "x": 101.881,
-            "y": 25.324,
-            "z": 153.829
+            "x": 103.57,
+            "y": 24,
+            "z": 138.81
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s2_new",
+          "note": "Olive 餐厅（Fusion 区域）一层角落餐桌椅上"
         },
         {
-          "id": "ground-zero-5",
+          "id": "ground-zero-s2-5",
           "position": {
-            "x": 82.063,
-            "y": 13.949,
-            "z": 136.265
+            "x": 121.12,
+            "y": 24,
+            "z": 186.72
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s2_new",
+          "note": "Kysperski（Fusion 旁）一层办公桌显示器下方"
         },
         {
-          "id": "ground-zero-6",
+          "id": "ground-zero-s2-6",
           "position": {
-            "x": 79.443,
-            "y": 13.993,
-            "z": -39.301
+            "x": 56.03,
+            "y": 31.6,
+            "z": 144.83
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s2_new",
+          "note": "Tarbank / Empire 二层活动抽屉柜顶上"
         },
         {
-          "id": "ground-zero-7",
-          "position": {
-            "x": -10.012,
-            "y": 30.812,
-            "z": 77.535
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "ground-zero-8",
-          "position": {
-            "x": 148.627,
-            "y": 23.163,
-            "z": -85.116
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "ground-zero-9",
-          "position": {
-            "x": 112.639,
-            "y": 23.442,
-            "z": -77.324
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "ground-zero-10",
-          "position": {
-            "x": -19.246,
-            "y": 30.175,
-            "z": 44.33
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "ground-zero-11",
-          "position": {
-            "x": -6.549,
-            "y": 30.478,
-            "z": 51.504
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "ground-zero-12",
-          "position": {
-            "x": 102.465,
-            "y": 29.449,
-            "z": 116.747
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "ground-zero-13",
-          "position": {
-            "x": 148.626,
-            "y": 23.267,
-            "z": 239.11
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "ground-zero-14",
-          "position": {
-            "x": 21.5,
-            "y": 23.36,
-            "z": 340.64
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "ground-zero-15",
-          "position": {
-            "x": 20.741,
-            "y": 24.86,
-            "z": 68.506
-          },
-          "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
-        },
-        {
-          "id": "ground-zero-16",
-          "position": {
-            "x": 13.617,
-            "y": 25.089,
-            "z": 65.544
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "ground-zero-17",
-          "position": {
-            "x": 35.635,
-            "y": 23.973,
-            "z": 138.122
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "ground-zero-18",
-          "position": {
-            "x": 55.256,
-            "y": 24.331,
-            "z": 152.51
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "ground-zero-19",
-          "position": {
-            "x": 61.876,
-            "y": 31.893,
-            "z": 150.505
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "ground-zero-20",
-          "position": {
-            "x": 121.562,
-            "y": 29.594,
-            "z": 151.823
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "ground-zero-21",
-          "position": {
-            "x": 95.102,
-            "y": 23.322,
-            "z": 204.732
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "ground-zero-22",
-          "position": {
-            "x": -22.395,
-            "y": 30.335,
-            "z": 79.91
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "ground-zero-23",
-          "position": {
-            "x": -3.446,
-            "y": 30.683,
-            "z": 70.217
-          },
-          "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
-        },
-        {
-          "id": "ground-zero-24",
+          "id": "ground-zero-s2-7",
           "position": {
             "x": -37.017,
             "y": 30.515,
             "z": 64.963
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s2_overlap",
+          "note": "TerraGroup 科技大楼二层前台打印机旁"
         },
         {
-          "id": "ground-zero-25",
+          "id": "ground-zero-s2-8",
+          "position": {
+            "x": 38.42,
+            "y": 24,
+            "z": 146.38
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s2_new",
+          "note": "Tarbank 一层大厅桌子上"
+        },
+        {
+          "id": "ground-zero-s2-9",
+          "position": {
+            "x": 177.61,
+            "y": 24,
+            "z": 23.14
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s2_new",
+          "note": "Joy Coffee 咖啡店休息区黑色椅子上"
+        },
+        {
+          "id": "ground-zero-s2-10",
+          "position": {
+            "x": 108.44,
+            "y": 24,
+            "z": 139.24
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s2_new",
+          "note": "Olive 餐厅一层左侧卡座上"
+        },
+        {
+          "id": "ground-zero-s2-11",
+          "position": {
+            "x": 56.6,
+            "y": 31.6,
+            "z": 130.6
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s2_new",
+          "note": "Empire / Tarbank 二层重机枪（Utyos）旁"
+        },
+        {
+          "id": "ground-zero-s2-12",
+          "position": {
+            "x": 60.75,
+            "y": 31.6,
+            "z": 147.39
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s2_new",
+          "note": "Empire / Tarbank 二层办公桌下方地面"
+        },
+        {
+          "id": "ground-zero-s2-13",
+          "position": {
+            "x": 18.84,
+            "y": 24,
+            "z": 63.46
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s2_new",
+          "note": "TerraGroup 大楼外咖啡馆椅子上"
+        },
+        {
+          "id": "ground-zero-s1-1",
+          "position": {
+            "x": -4.881,
+            "y": 30.101,
+            "z": 62.842
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-2",
+          "position": {
+            "x": 49.551,
+            "y": 23.379,
+            "z": 252.44
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-3",
+          "position": {
+            "x": 81.256,
+            "y": 23.347,
+            "z": 129.995
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-4",
+          "position": {
+            "x": 101.881,
+            "y": 25.324,
+            "z": 153.829
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-5",
+          "position": {
+            "x": 82.063,
+            "y": 13.949,
+            "z": 136.265
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-6",
+          "position": {
+            "x": 79.443,
+            "y": 13.993,
+            "z": -39.301
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-7",
+          "position": {
+            "x": -10.012,
+            "y": 30.812,
+            "z": 77.535
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-8",
+          "position": {
+            "x": 148.627,
+            "y": 23.163,
+            "z": -85.116
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-9",
+          "position": {
+            "x": 112.639,
+            "y": 23.442,
+            "z": -77.324
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-10",
+          "position": {
+            "x": -19.246,
+            "y": 30.175,
+            "z": 44.33
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-11",
+          "position": {
+            "x": -6.549,
+            "y": 30.478,
+            "z": 51.504
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-12",
+          "position": {
+            "x": 102.465,
+            "y": 29.449,
+            "z": 116.747
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-13",
+          "position": {
+            "x": 148.626,
+            "y": 23.267,
+            "z": 239.11
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-14",
+          "position": {
+            "x": 21.5,
+            "y": 23.36,
+            "z": 340.64
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-15",
+          "position": {
+            "x": 20.741,
+            "y": 24.86,
+            "z": 68.506
+          },
+          "documentIds": [
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-16",
+          "position": {
+            "x": 13.617,
+            "y": 25.089,
+            "z": 65.544
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-17",
+          "position": {
+            "x": 35.635,
+            "y": 23.973,
+            "z": 138.122
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-18",
+          "position": {
+            "x": 55.256,
+            "y": 24.331,
+            "z": 152.51
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-19",
+          "position": {
+            "x": 61.876,
+            "y": 31.893,
+            "z": 150.505
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-20",
+          "position": {
+            "x": 121.562,
+            "y": 29.594,
+            "z": 151.823
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-21",
+          "position": {
+            "x": 95.102,
+            "y": 23.322,
+            "z": 204.732
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-22",
+          "position": {
+            "x": -22.395,
+            "y": 30.335,
+            "z": 79.91
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-23",
+          "position": {
+            "x": -3.446,
+            "y": 30.683,
+            "z": 70.217
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
+        },
+        {
+          "id": "ground-zero-s1-25",
           "position": {
             "x": -45.05,
             "y": 30.381,
             "z": 66.688
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "ground-zero-26",
+          "id": "ground-zero-s1-26",
           "position": {
             "x": -9.919,
             "y": 30.496,
             "z": 53.968
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "ground-zero-27",
+          "id": "ground-zero-s1-27",
           "position": {
             "x": -12.381,
             "y": 30.687,
             "z": 40.107
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "ground-zero-28",
+          "id": "ground-zero-s1-28",
           "position": {
             "x": -28.058,
             "y": 30.142,
             "z": 82.224
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "ground-zero-29",
+          "id": "ground-zero-s1-29",
           "position": {
             "x": 11.405,
             "y": 23.96,
             "z": -44.887
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "ground-zero-30",
+          "id": "ground-zero-s1-30",
           "position": {
             "x": 197.242,
             "y": 17.197,
             "z": 43.646
           },
           "documentIds": [
-            "6a3182b72fd891345e047eef"
-          ]
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s1_legacy"
         }
       ]
     },
@@ -3489,314 +4509,342 @@
       ],
       "spawns": [
         {
-          "id": "the-labyrinth-1",
+          "id": "the-labyrinth-s1-1",
           "position": {
             "x": -6.51,
             "y": 0.748,
             "z": 35.674
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-2",
+          "id": "the-labyrinth-s1-2",
           "position": {
             "x": -4.734,
             "y": 0.219,
             "z": 10.185
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-3",
+          "id": "the-labyrinth-s1-3",
           "position": {
             "x": -1.721,
             "y": 0.264,
             "z": 35.816
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-4",
+          "id": "the-labyrinth-s1-4",
           "position": {
             "x": 7.964,
             "y": 0.846,
             "z": 4.321
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-5",
+          "id": "the-labyrinth-s1-5",
           "position": {
             "x": -24.956,
             "y": 0.54,
             "z": 40.085
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-6",
+          "id": "the-labyrinth-s1-6",
           "position": {
             "x": 0.264,
             "y": 0.953,
             "z": 54.576
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae",
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f6c40bc141ae6e05f8",
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-7",
+          "id": "the-labyrinth-s1-7",
           "position": {
             "x": 12.274,
             "y": 0.235,
             "z": 33.599
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-8",
+          "id": "the-labyrinth-s1-8",
           "position": {
             "x": -26.682,
             "y": 0.457,
             "z": 9.773
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-9",
+          "id": "the-labyrinth-s1-9",
           "position": {
             "x": 7.856,
             "y": 0.686,
             "z": -11.078
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae",
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f6c40bc141ae6e05f8",
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-10",
+          "id": "the-labyrinth-s1-10",
           "position": {
             "x": 14.288,
             "y": 0.303,
             "z": 9.438
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-11",
+          "id": "the-labyrinth-s1-11",
           "position": {
             "x": 12.304,
             "y": 1.017,
             "z": 19.15
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-12",
+          "id": "the-labyrinth-s1-12",
           "position": {
             "x": 15.01,
             "y": 0.982,
             "z": 16.511
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-13",
+          "id": "the-labyrinth-s1-13",
           "position": {
             "x": -9.111,
             "y": 0.957,
             "z": 30.449
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-14",
+          "id": "the-labyrinth-s1-14",
           "position": {
             "x": -5.44,
             "y": 0.695,
             "z": 26.742
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-15",
+          "id": "the-labyrinth-s1-15",
           "position": {
             "x": -7.468,
             "y": 0.345,
             "z": 30.627
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-16",
+          "id": "the-labyrinth-s1-16",
           "position": {
             "x": -16.893,
             "y": 0.045,
             "z": 34.948
           },
           "documentIds": [
-            "6a3182dc6cd8de21cf0a3a7d"
-          ]
+            "6aede7f95a386fe500765966"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-17",
+          "id": "the-labyrinth-s1-17",
           "position": {
             "x": 16.544,
             "y": 0.047,
             "z": 3.904
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-18",
+          "id": "the-labyrinth-s1-18",
           "position": {
             "x": -15.028,
             "y": 0.351,
             "z": 51.257
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-19",
+          "id": "the-labyrinth-s1-19",
           "position": {
             "x": -27.572,
             "y": 0.173,
             "z": 35.811
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-20",
+          "id": "the-labyrinth-s1-20",
           "position": {
             "x": -0.143,
             "y": 0.151,
             "z": -0.022
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-21",
+          "id": "the-labyrinth-s1-21",
           "position": {
             "x": 3.733,
             "y": 1.07,
             "z": 28.703
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-22",
+          "id": "the-labyrinth-s1-22",
           "position": {
             "x": 18.9,
             "y": 0.86,
             "z": 4.421
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-23",
+          "id": "the-labyrinth-s1-23",
           "position": {
             "x": 9.44,
             "y": 0.971,
             "z": 2.975
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-24",
+          "id": "the-labyrinth-s1-24",
           "position": {
             "x": 12.309,
             "y": 0.439,
             "z": 4.602
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-25",
+          "id": "the-labyrinth-s1-25",
           "position": {
             "x": -10.973,
             "y": 1.037,
             "z": 26.574
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-26",
+          "id": "the-labyrinth-s1-26",
           "position": {
             "x": -7.345,
             "y": 0.317,
             "z": 23.269
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-27",
+          "id": "the-labyrinth-s1-27",
           "position": {
             "x": 11.268,
             "y": 0.219,
             "z": 31.41
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         },
         {
-          "id": "the-labyrinth-28",
+          "id": "the-labyrinth-s1-28",
           "position": {
             "x": -16.293,
             "y": 1.179,
             "z": 8.622
           },
           "documentIds": [
-            "6a31824878450ec91c0ea1ae"
-          ]
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s1_legacy"
         }
       ]
     }

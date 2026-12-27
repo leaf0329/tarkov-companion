@@ -13,4 +13,14 @@ describe('maps static data', () => {
       defaultFloor: 'Ground_Level',
     });
   });
+  it('exposes recalibrated 13-deck icebreaker tiles and registers end of the line as unavailable', () => {
+    expect(mapsData.icebreaker.tile.floors).toHaveLength(13);
+    expect(mapsData.icebreaker.tile.floors[0]).toBe('Engine Room (-3)');
+    expect(mapsData.icebreaker.tile.floors.at(-1)).toBe('Bridge Roof (9)');
+    expect(mapsData.icebreaker.tile.defaultFloor).toBe('Infirmary (0)');
+    expect(mapsData.icebreaker.tile.tilePath).toBe(
+      'https://maps.tarkov.dev/icebreaker/0_infirmary/{z}/{x}/{y}.png'
+    );
+    expect(mapsData.endoftheline).toEqual({ unavailable: true });
+  });
 });

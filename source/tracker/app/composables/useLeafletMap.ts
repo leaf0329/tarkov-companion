@@ -450,6 +450,7 @@ export function useLeafletMap(options: UseLeafletMapOptions): UseLeafletMapRetur
     if (tileLayer.value) {
       // Leaflet's remove event detaches map listeners; clearing every listener first leaves a dead layer on zoom.
       tileLayer.value.off('tileerror');
+      tileLayer.value.off('tileload');
       leafletMap.removeLayer(tileLayer.value);
       tileLayer.value = null;
     }
@@ -466,8 +467,13 @@ export function useLeafletMap(options: UseLeafletMapOptions): UseLeafletMapRetur
         bounds,
         pane: 'mapBackground',
         tileSize: tileConfig.tileSize ?? 256,
+        errorTileUrl: 'data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=',
       });
       const layer = tileLayer.value;
+      let loadedTile = false;
+      layer.on('tileload', () => {
+        loadedTile = true;
+      });
       const attachTileErrorHandler = (currentIndex: number) => {
         const handleTileError = (event: L.LeafletEvent) => {
           if (
@@ -479,21 +485,16 @@ export function useLeafletMap(options: UseLeafletMapOptions): UseLeafletMapRetur
           const failedUrl = tilePaths[currentIndex] ?? tileConfig.tilePath;
           const nextIndex = currentIndex + 1;
           const nextUrl = tilePaths[nextIndex];
-          if (nextUrl) {
+          if (nextUrl && !loadedTile) {
             logger.warn(`Tile layer failed for ${failedUrl}. Trying fallback: ${nextUrl}`, event);
             layer.off('tileerror', handleTileError);
             layer.setUrl(nextUrl, true);
             attachTileErrorHandler(nextIndex);
             return;
           }
-          logger.error(`Tile layer failed for ${failedUrl}. No fallback URLs available.`, event);
-          layer.off('tileerror', handleTileError);
-          if (leafletMap.hasLayer(layer)) {
-            leafletMap.removeLayer(layer);
-          }
-          if (tileLayer.value === layer) {
-            tileLayer.value = null;
-          }
+          // Sparse tile pyramids (e.g., narrow hulls like Icebreaker) omit empty border tiles.
+          // Keep the layer mounted so valid tiles remain visible.
+          logger.debug(`Missing sparse tile for ${failedUrl}`, event);
         };
         layer.on('tileerror', handleTileError);
       };

@@ -31,6 +31,19 @@ const floorNames: Record<string, string> = {
   tunnels: 'tunnels',
   technical: 'technical',
   garage: 'garage',
+  engineroom3: 'icebreaker_engine',
+  fuelpumps2: 'icebreaker_fuel',
+  storagesecurity1: 'icebreaker_storage',
+  infirmary0: 'icebreaker_infirmary',
+  helipad1: 'icebreaker_helipad',
+  gymcanteen2: 'icebreaker_gym',
+  archives3: 'icebreaker_archives',
+  conferenceroom4: 'icebreaker_conference',
+  cabins5: 'icebreaker_cabins',
+  officersdeck6: 'icebreaker_officers',
+  stairsblocked7: 'icebreaker_stairs',
+  bridge8: 'icebreaker_bridge',
+  bridgeroof9: 'icebreaker_bridge_roof',
 };
 function getMapConfig(map: TarkovMap) {
   return typeof map.svg === 'object' ? map.svg : map.tile;
@@ -183,7 +196,7 @@ export function createKeyRoomDetails(
   return element;
 }
 function isUntranslatedTransitText(text: string): boolean {
-  return /(?:_TRANSIT_\d+_(?:DESC|COND)|^tr_\w+_cond$)/i.test(text);
+  return /(?:_TRANSIT_\d+_(?:DESC|COND)|^tr_\w+_(?:desc|cond)$)/i.test(text);
 }
 export function getTransitLabel(
   transit: MapTransit,
@@ -247,9 +260,19 @@ export function createSeasonDocumentDetails(map: TarkovMap, point: SeasonDocumen
     element.appendChild(line);
   }
   row(element, t('companion.point_floor'), getPointFloorLabel(map, point.position, t));
+  row(
+    element,
+    t('companion.season_document_status'),
+    t(`companion.season_document_statuses.${point.status}`)
+  );
+  if (point.note) row(element, t('companion.season_document_note'), point.note);
   if (point.documents.length > 1) row(element, '', t('companion.season_document_mixed'));
   row(element, '', t('companion.season_document_reference'));
-  row(element, t('companion.season_document_checked'), seasonDocumentData.checkedAt);
+  row(
+    element,
+    t('companion.season_document_checked'),
+    point.source.checkedAt ?? seasonDocumentData.checkedAt
+  );
   const source = document.createElement('a');
   source.href = point.source.url;
   source.target = '_blank';

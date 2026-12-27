@@ -4,6 +4,7 @@ import mapData from '@/data/maps.json';
 import {
   createExtractDetails,
   createKeyRoomDetails,
+  createSeasonDocumentDetails,
   createTransitDetails,
   getPointFloor,
   isPointOnSelectedFloor,
@@ -20,6 +21,7 @@ const t: PointTranslate = (key, values = {}) => {
 const reserve = { id: 'reserve', name: 'Reserve', ...mapData.reserve } as TarkovMap;
 const customs = { id: 'customs', name: 'Customs', ...mapData.customs } as TarkovMap;
 const labs = { id: 'labs', name: 'Labs', ...mapData.lab } as unknown as TarkovMap;
+const icebreaker = { id: 'icebreaker', name: 'Icebreaker', ...mapData.icebreaker } as unknown as TarkovMap;
 describe('map point floor and extraction details', () => {
   it('shows a transit destination, its underground floor and readable conditions as text', () => {
     const transit: MapTransit = {
@@ -49,7 +51,7 @@ describe('map point floor and extraction details', () => {
         customs,
         {
           id: 'special',
-          description: 'STR_TRANSIT_5_DESC',
+          description: 'tr_woods_eol_01_DESC',
           map: 'missing',
           position: { x: 0, y: 0, z: 0 },
           conditions,
@@ -59,7 +61,7 @@ describe('map point floor and extraction details', () => {
       );
       expect(popup.textContent).toContain('destination not recorded');
       expect(popup.textContent).toContain('in-game transit prompt');
-      expect(popup.textContent).not.toMatch(/_TRANSIT_|_cond/);
+      expect(popup.textContent).not.toMatch(/_TRANSIT_|_cond|_DESC/);
       if (conditions) expect(popup.textContent).toContain('additional conditions');
     }
   );
@@ -142,5 +144,91 @@ describe('map point floor and extraction details', () => {
     expect(popup.textContent).toContain('Dorm room key');
     expect(popup.textContent).toContain('Third floor');
     expect(popup.textContent).toContain('Power must be switched on');
+  });
+  it('resolves Icebreaker 13-deck lock heights and Patch 1.4 UN vehicle / Povodyr extract rules', () => {
+    expect(getPointFloor(icebreaker, { x: 0, y: 35.64, z: 0 })).toBe("Officers' Deck (6)");
+    expect(getPointFloor(icebreaker, { x: 0, y: 19.46, z: 0 })).toBe('Infirmary (0)');
+    expect(getPointFloor(icebreaker, { x: 0, y: 16.76, z: 0 })).toBe('Storage/Security (-1)');
+    expect(isPointOnSelectedFloor(icebreaker, { x: 0, y: 35.64, z: 0 }, "Officers' Deck (6)")).toBe(
+      true
+    );
+    const unVex = createExtractDetails(
+      customs,
+      {
+        id: '19695d05e08b49ce810d916a6047901797f2ae95',
+        name: 'UN Dorms V-Ex',
+        faction: 'pmc',
+        position: { x: 181.08, y: -0.71, z: 213.25 },
+      },
+      'UN Dorms V-Ex',
+      () => undefined,
+      t
+    );
+    expect(unVex.textContent).toContain('UNTAR vehicle exit');
+    const povodyr = createExtractDetails(
+      { id: '6abfb97d7cf98258c40ebf11', name: 'End of the Line' },
+      {
+        id: 'e7b016f0303429f8c294783ac74c5eb8c4ef0010',
+        name: "Povodyr's Path",
+        faction: 'pmc',
+        transferItem: { item: '6b1054ec890e372afd0ae56f', count: 1 },
+        position: { x: 7.13, y: 26.49, z: 18.31 },
+      },
+      "Povodyr's Path",
+      (id) => (id === '6b1054ec890e372afd0ae56f' ? "Povodyr's map" : undefined),
+      t
+    );
+    expect(povodyr.textContent).toContain("Povodyr's map × 1");
+  });
+  it('renders Season 2 confirmed and Season 1 legacy document details with status and hints as plain text', () => {
+    const factory = { id: '55f2d3fd4bdc2d5f408b4567', name: 'Factory', ...mapData.factory } as TarkovMap;
+    const popup = createSeasonDocumentDetails(
+      factory,
+      {
+        id: 'factory-s2-3',
+        position: { x: 13.221, y: 1.408, z: 38.554 },
+        documentIds: ['6aede7f6c40bc141ae6e05f8', '6aede7f52510c33996f99bd6'],
+        status: 's2_overlap',
+        tier: 'confirmed',
+        note: 'Office 1F desk drawer <img src=x>',
+        documents: [
+          { key: 'blueprints', id: '6aede7f6c40bc141ae6e05f8', color: '#22d3ee' },
+          { key: 'project', id: '6aede7f52510c33996f99bd6', color: '#fb923c' },
+        ],
+        source: {
+          label: 'Tarkov Docs Map + tarkov.dev',
+          url: 'https://tarkovdocsmap.com/',
+          checkedAt: '2026-12-27',
+        },
+      },
+      t
+    );
+    expect(popup.textContent).toContain('Season 2 documents');
+    expect(popup.textContent).toContain('Blueprints and technical documentation');
+    expect(popup.textContent).toContain('Project documentation');
+    expect(popup.textContent).toContain('Season 2 verified (overlaps Season 1)');
+    expect(popup.textContent).toContain('Location hint');
+    expect(popup.textContent).toContain('Office 1F desk drawer <img src=x>');
+    expect(popup.textContent).toContain('2026-12-27');
+    expect(popup.querySelector('img')).toBeNull();
+    const legacy = createSeasonDocumentDetails(
+      factory,
+      {
+        id: 'factory-s1-5',
+        position: { x: 73.711, y: 0.601, z: -34.377 },
+        documentIds: ['6aede7f6c40bc141ae6e05f8'],
+        status: 's1_legacy',
+        tier: 'legacy',
+        documents: [{ key: 'blueprints', id: '6aede7f6c40bc141ae6e05f8', color: '#22d3ee' }],
+        source: {
+          label: 'TarkovTracker / tarkov.dev',
+          url: 'https://tarkovtracker.org/',
+          checkedAt: '2026-11-23',
+        },
+      },
+      t
+    );
+    expect(legacy.textContent).toContain('Season 1 official reference');
+    expect(legacy.textContent).toContain('2026-11-23');
   });
 });

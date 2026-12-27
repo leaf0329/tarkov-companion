@@ -95,63 +95,57 @@
   },
   "icebreaker": {
     "tile": {
-      "tilePath": "https://assets.tarkov.dev/maps/icebreaker/06_infirmary/{z}/{x}/{y}.png",
+      "tilePath": "https://maps.tarkov.dev/icebreaker/0_infirmary/{z}/{x}/{y}.png",
       "tileSize": 256,
       "minZoom": 1,
-      "maxZoom": 5,
+      "maxZoom": 6,
       "transform": [
-        2,
-        125,
-        3.5,
-        91
+        1.4151464897733554,
+        30.99170812603648,
+        1.4151464897733554,
+        128.35378662244335
       ],
       "coordinateRotation": 180,
       "bounds": [
         [
-          77,
-          -64.5
+          21.9,
+          -90.7
         ],
         [
-          -65.5,
-          67.4
+          -22.099420166015626,
+          90.2
         ]
       ],
       "floors": [
-        "Infirmary",
-        "Helipad",
-        "Gym/Canteen",
-        "Accommodation (lower)",
-        "Accommodation (mid)",
-        "Accommodation (upper)",
-        "Officers' Deck",
-        "Stairs (blocked)",
-        "Bridge",
-        "Bridge Roof",
-        "Control Room",
-        "Engine Room",
-        "Engine Room (upper)",
-        "Fuel Pumps (lower)",
-        "Fuel Pumps",
-        "Storage/Security"
+        "Engine Room (-3)",
+        "Fuel Pumps (-2)",
+        "Storage/Security (-1)",
+        "Infirmary (0)",
+        "Helipad (1)",
+        "Gym/Canteen (2)",
+        "Archives (3)",
+        "Conference Room (4)",
+        "Cabins (5)",
+        "Officers' Deck (6)",
+        "Stairs (blocked) (7)",
+        "Bridge (8)",
+        "Bridge Roof (9)"
       ],
-      "defaultFloor": "Infirmary",
+      "defaultFloor": "Infirmary (0)",
       "floorTilePaths": {
-        "Infirmary": "https://assets.tarkov.dev/maps/icebreaker/06_infirmary/{z}/{x}/{y}.png",
-        "Helipad": "https://assets.tarkov.dev/maps/icebreaker/07_helipad/{z}/{x}/{y}.png",
-        "Gym/Canteen": "https://assets.tarkov.dev/maps/icebreaker/08_gym-canteen/{z}/{x}/{y}.png",
-        "Accommodation (lower)": "https://assets.tarkov.dev/maps/icebreaker/09_accommodation_lower/{z}/{x}/{y}.png",
-        "Accommodation (mid)": "https://assets.tarkov.dev/maps/icebreaker/10_accommodation_mid/{z}/{x}/{y}.png",
-        "Accommodation (upper)": "https://assets.tarkov.dev/maps/icebreaker/11_accommodation_upper/{z}/{x}/{y}.png",
-        "Officers' Deck": "https://assets.tarkov.dev/maps/icebreaker/12_officers_deck/{z}/{x}/{y}.png",
-        "Stairs (blocked)": "https://assets.tarkov.dev/maps/icebreaker/13_stairs_blocked/{z}/{x}/{y}.png",
-        "Bridge": "https://assets.tarkov.dev/maps/icebreaker/14_bridge/{z}/{x}/{y}.png",
-        "Bridge Roof": "https://assets.tarkov.dev/maps/icebreaker/15_bridge_roof/{z}/{x}/{y}.png",
-        "Control Room": "https://assets.tarkov.dev/maps/icebreaker/00_control_room/{z}/{x}/{y}.png",
-        "Engine Room": "https://assets.tarkov.dev/maps/icebreaker/01_engine_room/{z}/{x}/{y}.png",
-        "Engine Room (upper)": "https://assets.tarkov.dev/maps/icebreaker/02_engine_room_upper/{z}/{x}/{y}.png",
-        "Fuel Pumps (lower)": "https://assets.tarkov.dev/maps/icebreaker/03_fuel_pumps_lower/{z}/{x}/{y}.png",
-        "Fuel Pumps": "https://assets.tarkov.dev/maps/icebreaker/04_fuel_pumps/{z}/{x}/{y}.png",
-        "Storage/Security": "https://assets.tarkov.dev/maps/icebreaker/05_storage_ecurity/{z}/{x}/{y}.png"
+        "Engine Room (-3)": "https://maps.tarkov.dev/icebreaker/-3_engine_room/{z}/{x}/{y}.png",
+        "Fuel Pumps (-2)": "https://maps.tarkov.dev/icebreaker/-2_fuel_pumps/{z}/{x}/{y}.png",
+        "Storage/Security (-1)": "https://maps.tarkov.dev/icebreaker/-1_storage_security/{z}/{x}/{y}.png",
+        "Infirmary (0)": "https://maps.tarkov.dev/icebreaker/0_infirmary/{z}/{x}/{y}.png",
+        "Helipad (1)": "https://maps.tarkov.dev/icebreaker/1_helipad/{z}/{x}/{y}.png",
+        "Gym/Canteen (2)": "https://maps.tarkov.dev/icebreaker/2_gym_canteen/{z}/{x}/{y}.png",
+        "Archives (3)": "https://maps.tarkov.dev/icebreaker/3_archives/{z}/{x}/{y}.png",
+        "Conference Room (4)": "https://maps.tarkov.dev/icebreaker/4_conference_room/{z}/{x}/{y}.png",
+        "Cabins (5)": "https://maps.tarkov.dev/icebreaker/5_cabins/{z}/{x}/{y}.png",
+        "Officers' Deck (6)": "https://maps.tarkov.dev/icebreaker/6_officers_deck/{z}/{x}/{y}.png",
+        "Stairs (blocked) (7)": "https://maps.tarkov.dev/icebreaker/7_stairs_blocked/{z}/{x}/{y}.png",
+        "Bridge (8)": "https://maps.tarkov.dev/icebreaker/8_bridge/{z}/{x}/{y}.png",
+        "Bridge Roof (9)": "https://maps.tarkov.dev/icebreaker/9_bridge_roof/{z}/{x}/{y}.png"
       }
     }
   },
@@ -599,5 +593,8 @@
         }
       }
     ]
+  },
+  "endoftheline": {
+    "unavailable": true
   }
 }

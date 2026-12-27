@@ -1,87 +1,92 @@
 {
   "scope": "public game metadata only; no player progress or account identifiers sent",
-  "checkedAt": "2026-11-15",
+  "checkedAt": "2026-12-27",
+  "stringHydration": {
+    "url": "https://tarkovtracker.org/api/tarkov/strings?lang=zh&gameMode=pve",
+    "entries": 64562,
+    "overlay": "1.240"
+  },
   "records": [
     {
       "name": "bootstrap",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/bootstrap?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-10-30T06:40:13.993Z",
+      "fetchedAt": "2026-12-27T05:31:38.407Z",
       "bytes": 8024
     },
     {
       "name": "tasks-core",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/tasks-core?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-10-30T06:40:18.783Z",
-      "bytes": 3686475,
-      "overlay": "1.167"
+      "fetchedAt": "2026-12-27T05:31:41.797Z",
+      "bytes": 3732193,
+      "overlay": "1.240"
     },
     {
       "name": "tasks-objectives",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/tasks-objectives?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-10-30T06:40:16.398Z",
-      "bytes": 1431077,
-      "overlay": "1.167"
+      "fetchedAt": "2026-12-27T05:31:38.879Z",
+      "bytes": 1500311,
+      "overlay": "1.240"
     },
     {
       "name": "tasks-rewards",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/tasks-rewards?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-10-30T06:40:21.409Z",
-      "bytes": 689393,
-      "overlay": "1.167"
+      "fetchedAt": "2026-12-27T05:31:44.486Z",
+      "bytes": 728319,
+      "overlay": "1.240"
     },
     {
       "name": "hideout",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/hideout?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-10-30T06:40:20.365Z",
-      "bytes": 125839,
-      "overlay": "1.167"
+      "fetchedAt": "2026-12-27T05:31:43.780Z",
+      "bytes": 281561,
+      "overlay": "1.240"
     },
     {
       "name": "items-lite",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/items-lite?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-10-30T06:40:23.435Z",
-      "bytes": 7767056,
-      "overlay": "1.167"
+      "fetchedAt": "2026-12-27T05:31:49.850Z",
+      "bytes": 8176177,
+      "overlay": "1.240"
     },
     {
       "name": "map-spawns",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/map-spawns?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-10-30T06:40:25.533Z",
-      "bytes": 446546
+      "fetchedAt": "2026-12-27T05:31:51.123Z",
+      "bytes": 440304
     },
     {
       "name": "editions",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/editions?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-10-30T06:40:26.862Z",
-      "bytes": 100547,
-      "overlay": "1.167"
+      "fetchedAt": "2026-12-27T05:31:50.849Z",
+      "bytes": 119027,
+      "overlay": "1.240"
     },
     {
       "name": "prestige",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/prestige?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-10-30T06:40:24.594Z",
-      "bytes": 56069,
-      "overlay": "1.167"
+      "fetchedAt": "2026-12-27T05:31:50.730Z",
+      "bytes": 57833,
+      "overlay": "1.240"
     }
   ],
   "excluded": "Unverified placeholder_* rows, standalone Arena chores, and Shifting Balance temporary quests are not imported as permanent quests. Seasonal guides retain their own verification dates.",
   "taskSupplement": {
     "name": "verified-pve-task-supplements",
     "verifiedAt": "2026-11-15",
-    "upstreamCompared": "TarkovTracker overlay 1.177",
+    "upstreamCompared": "TarkovTracker overlay 1.240",
     "addedRealTaskIds": 18,
     "correctedExistingTaskIds": 1,
     "source": "https://www.eftarkov.com/task-tree",
     "details": "verified-pve-task-supplements.json",
-    "note": "Other public datasets retain their own fetchedAt dates. No live player data was sent to any source."
+    "note": "Existing upstream real records are retained when available; no live player data was sent to any source."
   }
 }

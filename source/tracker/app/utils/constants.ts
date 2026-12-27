@@ -150,6 +150,7 @@ export const MAP_NAME_MAPPING: Record<string, string> = {
   'ground zero tutorial': 'groundzero',
   'the labyrinth': 'labyrinth',
   terminal: 'terminal',
+  'end of the line': 'endoftheline',
 };
 // Mapping from tarkov.dev normalizedName to static data keys (locale-independent, preferred)
 export const MAP_NORMALIZED_NAME_MAPPING: Record<string, string> = {
@@ -160,6 +161,7 @@ export const MAP_NORMALIZED_NAME_MAPPING: Record<string, string> = {
   'ground-zero-tutorial': 'groundzero',
   'the-labyrinth': 'labyrinth',
   'streets-of-tarkov': 'streetsoftarkov',
+  'end-of-the-line': 'endoftheline',
 };
 // API Permissions
 export const API_PERMISSIONS: Record<string, { title: string; description: string }> = {
@@ -398,6 +400,8 @@ const MAP_ORDER = [
   'lab', // End game, requires access card
   'labyrinth', // Very end game
   'terminal', // Newest/end game content
+  'icebreaker', // Patch 1.x Boreas ship
+  'endoftheline', // Patch 1.4.0.0 underground bunker
 ] as const;
 // Sort maps by task progression order
 // Maps not in MAP_ORDER are placed at the end, sorted alphabetically

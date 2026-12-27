@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-10-30",
+  "checkedAt": "2026-12-27",
   "sources": [
     "https://tarkov.help/en/map/reserve/home",
     "https://tarkovflip.com/season/map/reserve",
@@ -8,7 +8,9 @@
     "https://tarkov.help/en/map/interchange/home",
     "https://escapefromtarkov.fandom.com/wiki/The_Lab",
     "https://www.tarkovhead.com/en/quest/regular/halloween-better-defence",
-    "https://tarkov.help/en/quest/halloween-rumors"
+    "https://tarkov.help/en/quest/halloween-rumors",
+    "https://www.escapefromtarkov.com/news",
+    "https://tarkovtracker.org/api/tarkov/tasks-core?lang=zh&gameMode=pve"
   ],
   "extracts": {
     "1dd5cede4fa747d279b076872c45fc59a4c3b916": [
@@ -120,6 +122,27 @@
     ],
     "event.2026.lab.sewage": [
       "halloween_sewage"
+    ],
+    "19695d05e08b49ce810d916a6047901797f2ae95": [
+      "un_vehicle"
+    ],
+    "7fc08de080485172b8367d4c8b890c20b1659666": [
+      "un_vehicle"
+    ],
+    "ea246eff1c13f20a0cfc520e7a664e4439ba70a9": [
+      "un_vehicle"
+    ],
+    "0809aa45bd1427d17f35877d6d28355e0c4b4245": [
+      "un_vehicle"
+    ],
+    "d776dbf5f7e476e705b95bdc94c7d5710655da8c": [
+      "un_vehicle"
+    ],
+    "f71570c07f1f8b40a2faafda5c07dd6a74845b94": [
+      "un_vehicle"
+    ],
+    "b12fdc2e9b47d318ef18343cc16e8321e49cc1b9": [
+      "un_vehicle"
     ]
   }
 }
