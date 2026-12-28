@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "guides": [
     {
       "id": "end-of-the-line",
       "tabLabel": "1.4 新图 · 终点线",
       "badge": "1.4.0.0 · 全模式 / PvE 可玩",
       "title": "1.4.0.0 新地图「End of the Line / 终点线」与「指引 / The Guiding Hand」攻略",
-      "checkedAt": "2026-12-27",
-      "scope": "2026-12-26 发布的 1.4.0.0 补丁新增全模式地下地堡地图 End of the Line（社区译作“终点线 / 终点站”，注意区别于地图「码头 / Terminal」）、新 Boss「Povodyr」及 Jaeger 系列解锁任务「The Guiding Hand（指引）」。公开接口（overlay 1.240）已收录新图编号（End_of_line / 6abfb97d7cf98258c40ebf11）、撤离点、与森林的双向转移点及钥匙门；但官方交互底图与该任务线的正式任务编号尚待上游收录，因此暂不加入自动任务勾选列表，也不伪造平面底图或任务坐标。",
+      "checkedAt": "2026-12-28",
+      "scope": "2026-12-26 发布的 1.4.0.0 补丁新增全模式地下地堡地图 End of the Line（社区译作“终点线 / 终点站”，注意区别于地图「码头 / Terminal」）、新 Boss「Povodyr」及 Jaeger 系列解锁任务「The Guiding Hand（指引）」。公开接口（overlay 1.241）已收录新图编号（End_of_line / 6abfb97d7cf98258c40ebf11）、撤离点、与森林的双向转移点及钥匙门；但官方交互底图与该任务线的正式任务编号尚待上游收录，因此暂不加入自动任务勾选列表，也不伪造平面底图或任务坐标。",
       "highlights": [
         {
           "title": "解锁前提",
@@ -122,12 +122,13 @@
         },
         {
           "slug": "guiding-hand-end-of-the-line",
-          "name": "终点线 / End of the Line",
+          "name": "邀请 / 终点线（Invitation / End of the Line）",
           "trader": "猎人 Jaeger",
-          "maps": "End of the Line（可经森林转移进入）",
+          "maps": "森林 Woods → End of the Line",
           "prerequisite": "完成 In Beast's Skin（三项试炼）",
           "objectives": [
-            "进入地下地堡新图 End of the Line 并推进与 Boss Povodyr 相关的后续目标。"
+            "接取后续任务「Invitation」后，前往森林狙击岩（Sniper Rock）附近地堡，经标记大门的转移点直接进入 End of the Line（无需额外钥匙或门票）。",
+            "进入地下地堡新图并推进与 Boss Povodyr 相关的后续目标。"
           ],
           "notes": [
             "该图底图尚待 tarkov.dev / 社区完成校准，选中「End of the Line」地图时可查看已公开的撤离点、转移点与钥匙摘要；日志组件已登记 End_of_line 场景名。"
@@ -141,12 +142,12 @@
       "tabLabel": "第二赛季 · UNTAR",
       "badge": "第二赛季 · 2026-12-26 开启",
       "title": "第二赛季「UNTAR Control（统合管制）」与冬季活动攻略",
-      "checkedAt": "2026-12-27",
-      "scope": "第二赛季「UNTAR Control」随 1.4.0.0 补丁上线，结束日期尚未公布。其中「第二赛季免费战斗通行证」与「藏身处圣诞树」全模式（PvE / PvP / 赛季服）可用；而 UNTAR 巡逻规则、全局修正、欧元跳蚤市场及下方 [UNTAR Control] 任务线为 PvP 赛季服专属，不影响常驻 PvE 角色进度。",
+      "checkedAt": "2026-12-28",
+      "scope": "第二赛季「UNTAR Control」随 1.4.0.0 补丁上线，结束日期尚未公布。其中「第二赛季免费战斗通行证」与「藏身处圣诞树」全模式（PvE / PvP / 赛季服）可用；而 UNTAR 巡逻规则、全局修正、欧元跳蚤市场及下方和平使者 15 项 [UNTAR Control] 任务线为 PvP 赛季服专属，不影响常驻 PvE 角色进度。",
       "highlights": [
         {
           "title": "第二赛季战斗通行证与文件点位说明（全模式共享）",
-          "body": "11 页免费通行证跨 PvE / PvP / 赛季服共享进度，收集 8 类第二赛季文件（财务、PMC、项目、蓝图、测试、员工、医疗、技术）推进解锁；11 张地图的文件类型分布与第一赛季一致。实时地图「图层 → 第二赛季文件」已升级为 11 张地图共 379 处分级参考刷点：① 实心圆为第二赛季已核实（85 处，含 39 处已复核重合点与 46 处本季新增/调整点，点击显示中文点位提示，社区图配准 RMS 0.65m–5.38m，已剔除存疑点）；② 空心环为去重后的第一赛季官方三维点参考（294 处，覆盖含迷宫在内的全 11 图，方便排查本季重合沿用点，点击明确标注待本季复核）。破冰船与终点线尚无已核实文件刷点，不作猜测标注。"
+          "body": "11 页免费通行证跨 PvE / PvP / 赛季服共享进度，收集 8 类第二赛季文件（财务、PMC、项目、蓝图、测试、员工、医疗、技术）推进解锁。实时地图「图层 → 第二赛季文件」已更新至 2026-12-28 的 10 张地图共 204 处第二赛季已核实刷点（含 20 处多类混合多色点，全部附中文点位提示；其中 89 处沿用 tarkov.dev 官方三维坐标的重合点，115 处经官方锚点平面校准，配准 RMS 0.45m–5.38m，已剔除 100 处存疑点）。破冰船（仅 1 处社区报告医务室病床点尚缺校准锚点）、迷宫与终点线暂不猜测标注。"
         },
         {
           "title": "冬季活动与藏身处圣诞树",
@@ -198,14 +199,30 @@
           "maps": "森林 Woods",
           "prerequisite": "Lay the Cable",
           "objectives": [
-            "在森林取得并上交 UN 机动部队行动报告。",
+            "在森林北部 Scav 地堡附近 UN 车辆周边取得并上交 UN 机动部队行动报告。",
             "在森林消灭 10 名目标。",
             "任务期间不得攻击 UNTAR 人员。"
           ],
           "notes": [
-            "后续章节仍随赛季进度更新，精确任务编号与点位坐标以游戏内及后续公开接口为准。"
+            "奖励包含约 14,000 经验、约 1,050 欧元、手雷/烟雾弹及 1 个第二赛季文件公文包。"
           ],
           "source": "https://tarkov.help/"
+        },
+        {
+          "slug": "untar-full-chain-4-15",
+          "name": "后续章节总览（第 4–15 项）：Decapitate the Hydra → Damage Control",
+          "trader": "和平使者 Peacekeeper（仅 PvP 赛季服）",
+          "maps": "多图推进",
+          "prerequisite": "Rerouting...",
+          "objectives": [
+            "第 4–7 项：Decapitate the Hydra（消灭 3 名任意 Boss）→ Full Disclosure → Vanguard → Radio Silence（解锁 UNTAR 医药箱）。",
+            "第 8–11 项：Roll Call → Battlefield Grapevine - Part 1 / Part 2 → Crisis of Confidence（解锁防弹插板箱）。",
+            "第 12–15 项：Counterattack → Winter Fishing → Field Tribunal → Damage Control（解锁弹匣箱）。"
+          ],
+          "notes": [
+            "跳蚤市场另由和平使者全局社区任务（Reshaping the Market，全服上交燃料）推进解锁，开启后仅以欧元交易；各任务详细三维坐标尚待上游公开接口收录。"
+          ],
+          "source": "https://www.escapefromtarkov.com/news"
         }
       ]
     }

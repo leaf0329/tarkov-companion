@@ -592,16 +592,6 @@
               <span class="h-2 w-2 rounded-full border border-black/50" :style="{ backgroundColor: document.color }" />
               {{ t('companion.season_document_types.' + document.key) }}
             </span>
-            <span v-if="visibleDocumentTypes.length" class="text-surface-400 flex items-center gap-2">
-              <span class="flex items-center gap-1">
-                <span class="bg-surface-200 h-2 w-2 rounded-full border border-black/60" />
-                {{ t('companion.season_document_tier_confirmed') }}
-              </span>
-              <span class="flex items-center gap-1">
-                <span class="border-surface-200 bg-surface-950/80 h-2.5 w-2.5 rounded-full border-2" />
-                {{ t('companion.season_document_tier_legacy') }}
-              </span>
-            </span>
             <span v-if="!visibleDocumentTypes.length">{{ t('companion.season_documents_empty') }}</span>
           </div>
         </div>

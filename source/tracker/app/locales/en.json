@@ -2820,13 +2820,10 @@
     "season_document_status": "Status",
     "season_document_statuses": {
       "s2_overlap": "Season 2 verified (overlaps Season 1)",
-      "s2_new": "Season 2 verified (new or relocated)",
-      "s1_legacy": "Season 1 official reference (pending Season 2 check; many overlap)"
+      "s2_new": "Season 2 verified (new or relocated)"
     },
-    "season_document_tier_confirmed": "Solid: S2 verified",
-    "season_document_tier_legacy": "Ring: S1 legacy ref",
     "season_document_note": "Location hint",
-    "season_document_reference": "Reference spawn positions compiled from public and community sources. A marker does not confirm that a document has spawned in this raid.",
+    "season_document_reference": "Calibrated reference spawn positions from public and community sources. A dot does not confirm that a document has spawned in this raid.",
     "season_document_mixed": "A multicolour dot groups several document types at the same reference position.",
     "season_document_checked": "Positions checked",
     "season_document_source": "Source",

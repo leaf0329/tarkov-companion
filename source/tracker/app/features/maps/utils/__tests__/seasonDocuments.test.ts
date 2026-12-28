@@ -22,13 +22,11 @@ const season2Maps = [
   { id: '5714dc692459777137212e12', name: 'Streets', ...mapData.streetsoftarkov } as TarkovMap,
   { id: '5b0fc42d86f7744a585f9105', name: 'The Lab', ...mapData.lab } as unknown as TarkovMap,
   { id: '653e6760052c01c1c805532f', name: 'Ground Zero', ...mapData.groundzero } as TarkovMap,
-  { id: '6733700029c367a3d40b02af', name: 'The Labyrinth', ...mapData.labyrinth } as unknown as TarkovMap,
 ];
 describe('Season 2 document positions', () => {
-  it('assigns every Season 2 and legacy reference position across all 11 maps to exactly one selectable floor', () => {
+  it('assigns every confirmed Season 2 reference position across all 10 maps to exactly one selectable floor', () => {
     expect(definitions.maps).toHaveLength(season2Maps.length);
-    let confirmed = 0;
-    let legacy = 0;
+    let total = 0;
     for (const map of season2Maps) {
       const config = typeof map.svg === 'object' ? map.svg : map.tile!;
       const floors = config.floors?.length ? config.floors : [config.defaultFloor ?? ''];
@@ -37,20 +35,14 @@ describe('Season 2 document positions', () => {
       expect(points).toHaveLength(source.spawns.length);
       expect(new Set(points.map((point) => point.id)).size).toBe(points.length);
       for (const point of points) {
+        total++;
         expect(point.documents).toHaveLength(point.documentIds.length);
-        if (point.tier === 'confirmed') {
-          confirmed++;
-          expect(point.note?.trim().length).toBeGreaterThan(0);
-          expect(point.source.checkedAt).toBe('2026-12-27');
-        } else {
-          legacy++;
-          expect(point.status).toBe('s1_legacy');
-          expect(point.source.checkedAt).toBe('2026-11-23');
-        }
+        expect(['s2_overlap', 's2_new']).toContain(point.status);
+        expect(point.note?.trim().length).toBeGreaterThan(0);
+        expect(point.source.checkedAt).toBe('2026-12-28');
       }
     }
-    expect(confirmed).toBe(85);
-    expect(legacy).toBe(294);
+    expect(total).toBe(204);
   });
   it('shows shared positions once when day/night or Ground Zero 21+ map IDs are merged', () => {
     const floor = 'Ground_Floor';

@@ -1,88 +1,88 @@
 {
   "scope": "public game metadata only; no player progress or account identifiers sent",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "stringHydration": {
     "url": "https://tarkovtracker.org/api/tarkov/strings?lang=zh&gameMode=pve",
-    "entries": 64562,
-    "overlay": "1.240"
+    "entries": 64567,
+    "overlay": "1.241"
   },
   "records": [
     {
       "name": "bootstrap",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/bootstrap?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-27T05:31:38.407Z",
+      "fetchedAt": "2026-12-28T12:28:09.878Z",
       "bytes": 8024
     },
     {
       "name": "tasks-core",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/tasks-core?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-27T05:31:41.797Z",
+      "fetchedAt": "2026-12-28T12:28:11.093Z",
       "bytes": 3732193,
-      "overlay": "1.240"
+      "overlay": "1.241"
     },
     {
       "name": "tasks-objectives",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/tasks-objectives?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-27T05:31:38.879Z",
+      "fetchedAt": "2026-12-28T12:28:12.643Z",
       "bytes": 1500311,
-      "overlay": "1.240"
+      "overlay": "1.241"
     },
     {
       "name": "tasks-rewards",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/tasks-rewards?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-27T05:31:44.486Z",
+      "fetchedAt": "2026-12-28T12:28:14.016Z",
       "bytes": 728319,
-      "overlay": "1.240"
+      "overlay": "1.241"
     },
     {
       "name": "hideout",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/hideout?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-27T05:31:43.780Z",
+      "fetchedAt": "2026-12-28T12:28:14.050Z",
       "bytes": 281561,
-      "overlay": "1.240"
+      "overlay": "1.241"
     },
     {
       "name": "items-lite",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/items-lite?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-27T05:31:49.850Z",
-      "bytes": 8176177,
-      "overlay": "1.240"
+      "fetchedAt": "2026-12-28T12:28:15.502Z",
+      "bytes": 8183546,
+      "overlay": "1.241"
     },
     {
       "name": "map-spawns",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/map-spawns?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-27T05:31:51.123Z",
+      "fetchedAt": "2026-12-28T12:28:18.995Z",
       "bytes": 440304
     },
     {
       "name": "editions",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/editions?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-27T05:31:50.849Z",
-      "bytes": 119027,
-      "overlay": "1.240"
+      "fetchedAt": "2026-12-28T12:28:16.821Z",
+      "bytes": 118772,
+      "overlay": "1.241"
     },
     {
       "name": "prestige",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/prestige?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-27T05:31:50.730Z",
+      "fetchedAt": "2026-12-28T12:28:16.728Z",
       "bytes": 57833,
-      "overlay": "1.240"
+      "overlay": "1.241"
     }
   ],
   "excluded": "Unverified placeholder_* rows, standalone Arena chores, and Shifting Balance temporary quests are not imported as permanent quests. Seasonal guides retain their own verification dates.",
   "taskSupplement": {
     "name": "verified-pve-task-supplements",
     "verifiedAt": "2026-11-15",
-    "upstreamCompared": "TarkovTracker overlay 1.240",
+    "upstreamCompared": "TarkovTracker overlay 1.241",
     "addedRealTaskIds": 18,
     "correctedExistingTaskIds": 1,
     "source": "https://www.eftarkov.com/task-tree",

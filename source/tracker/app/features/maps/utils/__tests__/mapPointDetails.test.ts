@@ -180,7 +180,7 @@ describe('map point floor and extraction details', () => {
     );
     expect(povodyr.textContent).toContain("Povodyr's map × 1");
   });
-  it('renders Season 2 confirmed and Season 1 legacy document details with status and hints as plain text', () => {
+  it('renders confirmed Season 2 document details with status and hints as plain text', () => {
     const factory = { id: '55f2d3fd4bdc2d5f408b4567', name: 'Factory', ...mapData.factory } as TarkovMap;
     const popup = createSeasonDocumentDetails(
       factory,
@@ -189,7 +189,6 @@ describe('map point floor and extraction details', () => {
         position: { x: 13.221, y: 1.408, z: 38.554 },
         documentIds: ['6aede7f6c40bc141ae6e05f8', '6aede7f52510c33996f99bd6'],
         status: 's2_overlap',
-        tier: 'confirmed',
         note: 'Office 1F desk drawer <img src=x>',
         documents: [
           { key: 'blueprints', id: '6aede7f6c40bc141ae6e05f8', color: '#22d3ee' },
@@ -198,7 +197,7 @@ describe('map point floor and extraction details', () => {
         source: {
           label: 'Tarkov Docs Map + tarkov.dev',
           url: 'https://tarkovdocsmap.com/',
-          checkedAt: '2026-12-27',
+          checkedAt: '2026-12-28',
         },
       },
       t
@@ -209,26 +208,7 @@ describe('map point floor and extraction details', () => {
     expect(popup.textContent).toContain('Season 2 verified (overlaps Season 1)');
     expect(popup.textContent).toContain('Location hint');
     expect(popup.textContent).toContain('Office 1F desk drawer <img src=x>');
-    expect(popup.textContent).toContain('2026-12-27');
+    expect(popup.textContent).toContain('2026-12-28');
     expect(popup.querySelector('img')).toBeNull();
-    const legacy = createSeasonDocumentDetails(
-      factory,
-      {
-        id: 'factory-s1-5',
-        position: { x: 73.711, y: 0.601, z: -34.377 },
-        documentIds: ['6aede7f6c40bc141ae6e05f8'],
-        status: 's1_legacy',
-        tier: 'legacy',
-        documents: [{ key: 'blueprints', id: '6aede7f6c40bc141ae6e05f8', color: '#22d3ee' }],
-        source: {
-          label: 'TarkovTracker / tarkov.dev',
-          url: 'https://tarkovtracker.org/',
-          checkedAt: '2026-11-23',
-        },
-      },
-      t
-    );
-    expect(legacy.textContent).toContain('Season 1 official reference');
-    expect(legacy.textContent).toContain('2026-11-23');
   });
 });
