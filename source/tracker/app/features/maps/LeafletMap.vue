@@ -36,7 +36,9 @@
             <li v-for="extract in unavailableMapIntel.extracts" :key="extract.id">
               <span>{{ extract.name }}</span>
               <span class="text-surface-400">（{{ extract.faction }}）</span>
-              <span v-if="extract.item" class="text-amber-300"> · {{ extract.item }}</span>
+              <span v-if="extract.conditions.length" class="text-amber-300">
+                · {{ extract.conditions.join(' ') }}
+              </span>
             </li>
           </ul>
         </div>
@@ -825,7 +827,11 @@
   import LeafletObjectiveTooltip from '@/features/maps/LeafletObjectiveTooltip.vue';
   import { renderCompanionMarkers } from '@/features/maps/utils/companionMarkers';
   import { detailedMapFor, referenceMapFor, withDetailedMap } from '@/features/maps/utils/detailedMaps';
-  import { createExtractDetails, getTransitLabel } from '@/features/maps/utils/mapPointDetails';
+  import {
+    createExtractDetails,
+    getExtractConditions,
+    getTransitLabel,
+  } from '@/features/maps/utils/mapPointDetails';
   import { bindMapPointPopup } from '@/features/maps/utils/mapPointPopup';
   import { getMarksHash, type MapMark } from '@/features/maps/utils/marksHash';
   import {
@@ -977,16 +983,17 @@
     return props.map?.unavailable === true;
   });
   const unavailableMapIntel = computed(() => {
-    const extracts = (props.map?.extracts ?? []).map((extract) => ({
+    const map = props.map;
+    const unknownCondition = t('companion.extract_conditions_unknown');
+    const extracts = (map?.extracts ?? []).map((extract) => ({
       id: extract.id,
       name: extract.name,
       faction: t(`companion.extract_factions.${extract.faction ?? 'unknown'}`),
-      item: extract.transferItem
-        ? t('companion.extract_item_required', {
-            name: itemName(extract.transferItem.item) ?? t('companion.item_unknown'),
-            count: extract.transferItem.count,
-          })
-        : '',
+      conditions: map
+        ? getExtractConditions(map, extract, itemName, t).filter(
+            (condition) => condition !== unknownCondition
+          )
+        : [],
     }));
     const transits = (props.map?.transits ?? []).map((transit) => {
       const destination = mapMetadata.maps.find((candidate) => candidate.id === transit.map)?.name;

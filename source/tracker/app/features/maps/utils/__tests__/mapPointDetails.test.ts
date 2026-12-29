@@ -179,6 +179,20 @@ describe('map point floor and extraction details', () => {
       t
     );
     expect(povodyr.textContent).toContain("Povodyr's map × 1");
+    const flooded = createExtractDetails(
+      { id: '6abfb97d7cf98258c40ebf11', name: 'End of the Line' },
+      {
+        id: '40a2db97ab6a665514501c17b5a942b76cd268b0',
+        name: 'Flooded Basement',
+        faction: 'shared',
+        position: { x: 0, y: 0, z: 0 },
+      },
+      'Flooded Basement',
+      () => undefined,
+      t
+    );
+    expect(flooded.textContent).toContain('train station control room');
+    expect(flooded.textContent).toContain('backpack');
   });
   it('renders confirmed Season 2 document details with status and hints as plain text', () => {
     const factory = { id: '55f2d3fd4bdc2d5f408b4567', name: 'Factory', ...mapData.factory } as TarkovMap;
@@ -197,7 +211,7 @@ describe('map point floor and extraction details', () => {
         source: {
           label: 'Tarkov Docs Map + tarkov.dev',
           url: 'https://tarkovdocsmap.com/',
-          checkedAt: '2026-12-28',
+          checkedAt: '2026-12-29',
         },
       },
       t
@@ -208,7 +222,7 @@ describe('map point floor and extraction details', () => {
     expect(popup.textContent).toContain('Season 2 verified (overlaps Season 1)');
     expect(popup.textContent).toContain('Location hint');
     expect(popup.textContent).toContain('Office 1F desk drawer <img src=x>');
-    expect(popup.textContent).toContain('2026-12-28');
+    expect(popup.textContent).toContain('2026-12-29');
     expect(popup.querySelector('img')).toBeNull();
   });
 });

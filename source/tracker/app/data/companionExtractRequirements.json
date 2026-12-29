@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-29",
   "sources": [
     "https://tarkov.help/en/map/reserve/home",
     "https://tarkovflip.com/season/map/reserve",
@@ -143,6 +143,10 @@
     ],
     "b12fdc2e9b47d318ef18343cc16e8321e49cc1b9": [
       "un_vehicle"
+    ],
+    "40a2db97ab6a665514501c17b5a942b76cd268b0": [
+      "eol_flooded_basement",
+      "no_backpack"
     ]
   }
 }
