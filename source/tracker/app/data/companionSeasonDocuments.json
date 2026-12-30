@@ -1,11 +1,11 @@
 {
   "season": "UNTAR Control (Season 2)",
-  "checkedAt": "2026-12-29",
+  "checkedAt": "2026-12-30",
   "source": {
     "label": "Tarkov Docs Map + tarkov.dev",
     "url": "https://tarkovdocsmap.com/",
-    "checkedAt": "2026-12-29",
-    "note": "8 类第二赛季文件正式物品编号取自 tarkovtracker.org / tarkov.dev 公开接口（overlay 1.245）；共收录 10 张地图 238 处第二赛季已核实刷点（含 32 处多类混合多色点），基于 Tarkov Docs Map（2026-12-29 核对，已剔除 101 处 UNCONFIRMED 存疑点）整理：其中与第一赛季重合的 97 处沿用 tarkov.dev 官方三维坐标，其余 141 处以官方坐标与任务点锚点作平面校准（各图配准 RMS 0.45m–5.38m，高度为同层参考）。破冰船（1 处社区报告医务室病床点尚缺校准锚点）、迷宫（仅存疑点）与终点线暂未导入。",
+    "checkedAt": "2026-12-30",
+    "note": "8 类第二赛季文件正式物品编号取自 tarkovtracker.org / tarkov.dev 公开接口（overlay 1.245）；共收录 10 张地图 250 处第二赛季已核实刷点（含 73 处多类混合多色点），基于 Tarkov Docs Map（2026-12-30 核对，已剔除 94 处 UNCONFIRMED 存疑点）整理：其中与第一赛季重合的 101 处沿用 tarkov.dev 官方三维坐标，其余 149 处以官方坐标与任务点锚点作平面校准（各图配准 RMS 0.45m–5.38m，高度为同层参考）。破冰船（1 处社区报告医务室病床点尚缺校准锚点）、迷宫（仅存疑点）与末路暂未导入。",
     "calibration": [
       {
         "map": "factory",
@@ -45,7 +45,7 @@
       {
         "map": "reserve",
         "view": "exact-s1-match",
-        "matchedAnchors": "26/27",
+        "matchedAnchors": "27/28",
         "rmsMeters": 0,
         "maxMeters": 0
       },
@@ -136,6 +136,7 @@
             "z": 36.963
           },
           "documentIds": [
+            "6aede7f6c40bc141ae6e05f8",
             "6aede7f52510c33996f99bd6"
           ],
           "status": "s2_overlap",
@@ -149,7 +150,8 @@
             "z": 34.62
           },
           "documentIds": [
-            "6aede7f6c40bc141ae6e05f8"
+            "6aede7f6c40bc141ae6e05f8",
+            "6aede7f52510c33996f99bd6"
           ],
           "status": "s2_overlap",
           "note": "办公区三层走廊铁柜抽屉内"
@@ -245,7 +247,8 @@
             "z": -34.902
           },
           "documentIds": [
-            "6aede7f6c40bc141ae6e05f8"
+            "6aede7f6c40bc141ae6e05f8",
+            "6aede7f52510c33996f99bd6"
           ],
           "status": "s2_overlap",
           "note": "医疗楼一层储物柜内"
@@ -266,9 +269,9 @@
         {
           "id": "factory-s2-11",
           "position": {
-            "x": 23.29,
+            "x": 16.97,
             "y": -2.2,
-            "z": -15.11
+            "z": -15.06
           },
           "documentIds": [
             "6aede7f6c40bc141ae6e05f8"
@@ -284,7 +287,8 @@
             "z": -15.488
           },
           "documentIds": [
-            "6aede7f6c40bc141ae6e05f8"
+            "6aede7f6c40bc141ae6e05f8",
+            "6aede7f52510c33996f99bd6"
           ],
           "status": "s2_overlap",
           "note": "泵站内左侧蓝色储物柜底部旁"
@@ -323,6 +327,7 @@
             "z": -18.99
           },
           "documentIds": [
+            "6aede7f6c40bc141ae6e05f8",
             "6aede7f52510c33996f99bd6"
           ],
           "status": "s2_overlap",
@@ -350,7 +355,8 @@
             "z": 41.015
           },
           "documentIds": [
-            "6aede7f6c40bc141ae6e05f8"
+            "6aede7f6c40bc141ae6e05f8",
+            "6aede7f52510c33996f99bd6"
           ],
           "status": "s2_overlap",
           "note": "后院办公室书桌上、电脑机箱上方"
@@ -404,7 +410,8 @@
             "z": -35.03
           },
           "documentIds": [
-            "6aede7f6c40bc141ae6e05f8"
+            "6aede7f6c40bc141ae6e05f8",
+            "6aede7f52510c33996f99bd6"
           ],
           "status": "s2_new",
           "note": "一号门附近安全帽后方长椅上"
@@ -444,6 +451,7 @@
             "z": -34.936
           },
           "documentIds": [
+            "6aede7f6c40bc141ae6e05f8",
             "6aede7f52510c33996f99bd6"
           ],
           "status": "s2_overlap",
@@ -457,6 +465,7 @@
             "z": -31.78
           },
           "documentIds": [
+            "6aede7f6c40bc141ae6e05f8",
             "6aede7f52510c33996f99bd6"
           ],
           "status": "s2_new",
@@ -465,12 +474,13 @@
         {
           "id": "factory-s2-26",
           "position": {
-            "x": 69.12,
+            "x": 68.57,
             "y": 1.5,
-            "z": -19.74
+            "z": -18.22
           },
           "documentIds": [
-            "6aede7f6c40bc141ae6e05f8"
+            "6aede7f6c40bc141ae6e05f8",
+            "6aede7f52510c33996f99bd6"
           ],
           "status": "s2_new",
           "note": "玻璃走廊内头盔旁的箱子顶上"
@@ -483,7 +493,8 @@
             "z": 17.515
           },
           "documentIds": [
-            "6aede7f6c40bc141ae6e05f8"
+            "6aede7f6c40bc141ae6e05f8",
+            "6aede7f52510c33996f99bd6"
           ],
           "status": "s2_overlap",
           "note": "沙发旁小货架格内"
@@ -576,7 +587,8 @@
             "z": 22.039
           },
           "documentIds": [
-            "6aede7f6c40bc141ae6e05f8"
+            "6aede7f6c40bc141ae6e05f8",
+            "6aede7f52510c33996f99bd6"
           ],
           "status": "s2_overlap",
           "note": "三号门前维修车间齐头高货架上"
@@ -589,6 +601,7 @@
             "z": 29.466
           },
           "documentIds": [
+            "6aede7f6c40bc141ae6e05f8",
             "6aede7f52510c33996f99bd6"
           ],
           "status": "s2_overlap",
@@ -628,7 +641,8 @@
             "z": -36.92
           },
           "documentIds": [
-            "6aede7f6c40bc141ae6e05f8"
+            "6aede7f6c40bc141ae6e05f8",
+            "6aede7f52510c33996f99bd6"
           ],
           "status": "s2_new",
           "note": "连接后院与医疗帐篷的杂物间蓝色油桶顶上"
@@ -706,10 +720,24 @@
             "z": 58.27
           },
           "documentIds": [
+            "6aede7f6c40bc141ae6e05f8",
             "6aede7f52510c33996f99bd6"
           ],
           "status": "s2_new",
           "note": "敞开集装箱内武器箱顶上"
+        },
+        {
+          "id": "factory-s2-45",
+          "position": {
+            "x": 1.13,
+            "y": 1.5,
+            "z": -45.19
+          },
+          "documentIds": [
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_new",
+          "note": "室外水泥袋堆顶上"
         }
       ]
     },
@@ -1400,6 +1428,19 @@
           ],
           "status": "s2_overlap",
           "note": "Scav 地堡上方宿舍集装箱角落床铺上"
+        },
+        {
+          "id": "woods-s2-26",
+          "position": {
+            "x": -89.21,
+            "y": 5,
+            "z": -382.5
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s2_new",
+          "note": "UN 路障拖车/卡车后方 UNTAR 物资箱堆旁"
         }
       ]
     },
@@ -1416,6 +1457,7 @@
             "z": -792.83
           },
           "documentIds": [
+            "6aede7f459cabf487f9259ad",
             "6aede7fa93dc8cb89cdfb5df"
           ],
           "status": "s2_new",
@@ -1593,6 +1635,19 @@
         {
           "id": "lighthouse-s2-15",
           "position": {
+            "x": -80.84,
+            "y": 15,
+            "z": 371.91
+          },
+          "documentIds": [
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s2_new",
+          "note": "南部隧道内绿色桌子上"
+        },
+        {
+          "id": "lighthouse-s2-16",
+          "position": {
             "x": -116.09,
             "y": 15,
             "z": 381.6
@@ -1604,7 +1659,7 @@
           "note": "南部新地下隧道右拐前服务器机柜内"
         },
         {
-          "id": "lighthouse-s2-16",
+          "id": "lighthouse-s2-17",
           "position": {
             "x": -137.62,
             "y": 15,
@@ -1617,7 +1672,7 @@
           "note": "南部隧道出口倒扣蓝色气瓶砸破的木箱内"
         },
         {
-          "id": "lighthouse-s2-17",
+          "id": "lighthouse-s2-18",
           "position": {
             "x": -111.68,
             "y": 15,
@@ -1631,7 +1686,7 @@
           "note": "南部隧道内货架上安全帽紧邻处"
         },
         {
-          "id": "lighthouse-s2-18",
+          "id": "lighthouse-s2-19",
           "position": {
             "x": -70.08,
             "y": 15,
@@ -1644,17 +1699,31 @@
           "note": "南部隧道 4 个蓝色 UNTAR 油桶旁破损木箱顶上"
         },
         {
-          "id": "lighthouse-s2-19",
+          "id": "lighthouse-s2-20",
           "position": {
             "x": 7.23,
             "y": 15,
             "z": 146.63
           },
           "documentIds": [
-            "6aede7f459cabf487f9259ad"
+            "6aede7f459cabf487f9259ad",
+            "6aede7fa93dc8cb89cdfb5df"
           ],
           "status": "s2_new",
           "note": "主路 UN 营地桌子旁的椅子上"
+        },
+        {
+          "id": "lighthouse-s2-21",
+          "position": {
+            "x": -100.42,
+            "y": 15,
+            "z": 376.27
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s2_new",
+          "note": "南部隧道敞开的重型铁门前，铁丝网旁木箱堆顶上"
         }
       ]
     },
@@ -1737,6 +1806,7 @@
             "z": 295.74
           },
           "documentIds": [
+            "6aede7f7493dd60fdd6aec84",
             "6aede7fa93dc8cb89cdfb5df"
           ],
           "status": "s2_new",
@@ -1897,7 +1967,7 @@
             "6aede7fa93dc8cb89cdfb5df"
           ],
           "status": "s2_new",
-          "note": "海岸线东侧蓝色帐篷后部桌面水杯之间"
+          "note": "疗养院东侧蓝色帐篷后部桌面水杯之间"
         },
         {
           "id": "shoreline-s2-19",
@@ -1916,6 +1986,20 @@
         {
           "id": "shoreline-s2-20",
           "position": {
+            "x": -234.98,
+            "y": -15,
+            "z": 405.18
+          },
+          "documentIds": [
+            "6aede7f7493dd60fdd6aec84",
+            "6aede7fa93dc8cb89cdfb5df"
+          ],
+          "status": "s2_new",
+          "note": "加油站外桌子上"
+        },
+        {
+          "id": "shoreline-s2-21",
+          "position": {
             "x": -318.61,
             "y": -15,
             "z": -145.18
@@ -1927,7 +2011,7 @@
           "note": "疗养院东侧营地角落缺箱处的托盘堆顶上"
         },
         {
-          "id": "shoreline-s2-21",
+          "id": "shoreline-s2-22",
           "position": {
             "x": -268.72,
             "y": -0.5,
@@ -1941,7 +2025,7 @@
           "note": "疗养院行政楼二层办公室角落沙发上"
         },
         {
-          "id": "shoreline-s2-22",
+          "id": "shoreline-s2-23",
           "position": {
             "x": -324.28,
             "y": -15,
@@ -1954,7 +2038,7 @@
           "note": "疗养院东北 UNTAR 帐篷木箱夹缝箱子上"
         },
         {
-          "id": "shoreline-s2-23",
+          "id": "shoreline-s2-24",
           "position": {
             "x": -188.83,
             "y": -15,
@@ -1967,7 +2051,7 @@
           "note": "沙袋工事后方防水布上"
         },
         {
-          "id": "shoreline-s2-24",
+          "id": "shoreline-s2-25",
           "position": {
             "x": -512.655,
             "y": -21.762,
@@ -1981,7 +2065,7 @@
           "note": "气象雷达站一层室内沙发上"
         },
         {
-          "id": "shoreline-s2-25",
+          "id": "shoreline-s2-26",
           "position": {
             "x": -507.85,
             "y": -15,
@@ -1994,7 +2078,7 @@
           "note": "气象雷达站建筑外墙旁绿色油桶上"
         },
         {
-          "id": "shoreline-s2-26",
+          "id": "shoreline-s2-27",
           "position": {
             "x": -239.17,
             "y": -0.5,
@@ -2107,19 +2191,6 @@
         {
           "id": "reserve-s2-8",
           "position": {
-            "x": -159.575,
-            "y": -2.492,
-            "z": 0.251
-          },
-          "documentIds": [
-            "6aede7f459cabf487f9259ad"
-          ],
-          "status": "s2_overlap",
-          "note": "黑象楼（Black Bishop）电话下方小货架格内"
-        },
-        {
-          "id": "reserve-s2-9",
-          "position": {
             "x": -41.855,
             "y": 19.68,
             "z": 174.125
@@ -2131,7 +2202,7 @@
           "note": "穹顶北侧岗亭（RB-KPRL）窗台上（可隔窗拾取）"
         },
         {
-          "id": "reserve-s2-10",
+          "id": "reserve-s2-9",
           "position": {
             "x": -43.367,
             "y": 18.783,
@@ -2144,7 +2215,7 @@
           "note": "穹顶岗亭货架与墙壁夹缝间"
         },
         {
-          "id": "reserve-s2-11",
+          "id": "reserve-s2-10",
           "position": {
             "x": 58.42,
             "y": -5.586,
@@ -2157,7 +2228,7 @@
           "note": "岗楼后室书桌格内"
         },
         {
-          "id": "reserve-s2-12",
+          "id": "reserve-s2-11",
           "position": {
             "x": 60.913,
             "y": -4.171,
@@ -2170,7 +2241,7 @@
           "note": "K4 仓库内纸箱墙与绿色铁架床旁小边桌上"
         },
         {
-          "id": "reserve-s2-13",
+          "id": "reserve-s2-12",
           "position": {
             "x": 13.586,
             "y": -0.01,
@@ -2183,7 +2254,7 @@
           "note": "黑马楼（Black Knight）三层宿舍进门正前方电脑桌旁"
         },
         {
-          "id": "reserve-s2-14",
+          "id": "reserve-s2-13",
           "position": {
             "x": -4.75,
             "y": 22.64,
@@ -2196,7 +2267,7 @@
           "note": "穹顶 RB-KORL 进门右侧两座书架之间地面"
         },
         {
-          "id": "reserve-s2-15",
+          "id": "reserve-s2-14",
           "position": {
             "x": -129.032,
             "y": -2.427,
@@ -2209,7 +2280,7 @@
           "note": "黑象楼（Black Bishop）房间角落货架倒数第三层"
         },
         {
-          "id": "reserve-s2-16",
+          "id": "reserve-s2-15",
           "position": {
             "x": -42.898,
             "y": -13.922,
@@ -2222,7 +2293,7 @@
           "note": "地下 D2 无线电办公室内显示器旁桌上"
         },
         {
-          "id": "reserve-s2-17",
+          "id": "reserve-s2-16",
           "position": {
             "x": 27.885,
             "y": -5.057,
@@ -2235,7 +2306,7 @@
           "note": "火车车厢托盘门内左侧床铺上"
         },
         {
-          "id": "reserve-s2-18",
+          "id": "reserve-s2-17",
           "position": {
             "x": -108.028,
             "y": -14.322,
@@ -2248,7 +2319,7 @@
           "note": "地下指挥部后办公室内文件柜旁地面"
         },
         {
-          "id": "reserve-s2-19",
+          "id": "reserve-s2-18",
           "position": {
             "x": -161.031,
             "y": 0.296,
@@ -2261,7 +2332,7 @@
           "note": "黑兵楼（Black Pawn）南侧楼梯井前货架上"
         },
         {
-          "id": "reserve-s2-20",
+          "id": "reserve-s2-19",
           "position": {
             "x": -123.09,
             "y": -2.768,
@@ -2274,7 +2345,7 @@
           "note": "白兵楼（White Pawn）西楼梯与 RB-ORB2 房间之间角落"
         },
         {
-          "id": "reserve-s2-21",
+          "id": "reserve-s2-20",
           "position": {
             "x": 14.911,
             "y": 0.274,
@@ -2287,7 +2358,7 @@
           "note": "黑马楼（Black Knight）三层靠窗倒地铁柜顶上"
         },
         {
-          "id": "reserve-s2-22",
+          "id": "reserve-s2-21",
           "position": {
             "x": 60.077,
             "y": -5.609,
@@ -2300,7 +2371,7 @@
           "note": "双抽屉第一间上锁房桌子下方"
         },
         {
-          "id": "reserve-s2-23",
+          "id": "reserve-s2-22",
           "position": {
             "x": -54.391,
             "y": -0.492,
@@ -2313,7 +2384,7 @@
           "note": "国王楼（White King）两张办公桌之间地面"
         },
         {
-          "id": "reserve-s2-24",
+          "id": "reserve-s2-23",
           "position": {
             "x": -14.824,
             "y": 22.581,
@@ -2326,7 +2397,7 @@
           "note": "穹顶 RB-RLSA 房间饮水机与文件柜之间"
         },
         {
-          "id": "reserve-s2-25",
+          "id": "reserve-s2-24",
           "position": {
             "x": -154.953,
             "y": -3.201,
@@ -2339,7 +2410,7 @@
           "note": "黑兵楼（Black Pawn）文件柜旁地面"
         },
         {
-          "id": "reserve-s2-26",
+          "id": "reserve-s2-25",
           "position": {
             "x": -127.835,
             "y": -8.551,
@@ -2352,7 +2423,7 @@
           "note": "黑象楼（Black Bishop）地下室教室后角书桌上"
         },
         {
-          "id": "reserve-s2-27",
+          "id": "reserve-s2-26",
           "position": {
             "x": -164.698,
             "y": 0.285,
@@ -2363,6 +2434,32 @@
           ],
           "status": "s2_overlap",
           "note": "黑兵楼上锁房间 RB-OB 内货架上"
+        },
+        {
+          "id": "reserve-s2-27",
+          "position": {
+            "x": -163.567,
+            "y": 2.909,
+            "z": 31.309
+          },
+          "documentIds": [
+            "6aede7f52510c33996f99bd6"
+          ],
+          "status": "s2_overlap",
+          "note": "黑兵楼（Black Pawn）四层军械间铁门后沙发上"
+        },
+        {
+          "id": "reserve-s2-28",
+          "position": {
+            "x": -159.575,
+            "y": -2.492,
+            "z": 0.251
+          },
+          "documentIds": [
+            "6aede7f459cabf487f9259ad"
+          ],
+          "status": "s2_overlap",
+          "note": "黑象楼（Black Bishop）电话下方小货架格内"
         }
       ]
     },
@@ -2374,9 +2471,9 @@
         {
           "id": "interchange-s2-1",
           "position": {
-            "x": 163.12,
+            "x": 160.45,
             "y": 22,
-            "z": -73.8
+            "z": -61.77
           },
           "documentIds": [
             "6aede7f6c40bc141ae6e05f8"
@@ -2446,6 +2543,7 @@
             "z": -346.33
           },
           "documentIds": [
+            "6aede7f3179ad57c2e08dc67",
             "6aede7f6c40bc141ae6e05f8"
           ],
           "status": "s2_new",
@@ -2459,13 +2557,28 @@
             "z": -65.54
           },
           "documentIds": [
-            "6aede7f3179ad57c2e08dc67"
+            "6aede7f3179ad57c2e08dc67",
+            "6aede7f6c40bc141ae6e05f8"
           ],
           "status": "s2_new",
           "note": "商场正门南侧 UNTAR 帐篷内箱子顶上"
         },
         {
           "id": "interchange-s2-8",
+          "position": {
+            "x": 141.65,
+            "y": 22,
+            "z": -27.6
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67",
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_new",
+          "note": "室外游乐场滑梯下方木箱上"
+        },
+        {
+          "id": "interchange-s2-9",
           "position": {
             "x": 285.31,
             "y": 22,
@@ -2478,11 +2591,11 @@
           "note": "高速路障处绿色帐篷旁破损木箱上"
         },
         {
-          "id": "interchange-s2-9",
+          "id": "interchange-s2-10",
           "position": {
             "x": 260.87,
             "y": 22,
-            "z": -427.06
+            "z": -425.93
           },
           "documentIds": [
             "6aede7f3179ad57c2e08dc67"
@@ -2491,20 +2604,21 @@
           "note": "通往街区转移点附近 UNTAR 营地办公桌上"
         },
         {
-          "id": "interchange-s2-10",
+          "id": "interchange-s2-11",
           "position": {
             "x": 284.41,
             "y": 22,
             "z": 2.5
           },
           "documentIds": [
+            "6aede7f3179ad57c2e08dc67",
             "6aede7f6c40bc141ae6e05f8"
           ],
           "status": "s2_new",
           "note": "高速路障蓝色 UN 帐篷附近桌子上"
         },
         {
-          "id": "interchange-s2-11",
+          "id": "interchange-s2-12",
           "position": {
             "x": -129.85,
             "y": 22,
@@ -2517,7 +2631,7 @@
           "note": "商场南侧 UNTAR 营地帐篷下白色椅子上"
         },
         {
-          "id": "interchange-s2-12",
+          "id": "interchange-s2-13",
           "position": {
             "x": -341.93,
             "y": 22,
@@ -2530,7 +2644,7 @@
           "note": "商场后方小营地木箱上"
         },
         {
-          "id": "interchange-s2-13",
+          "id": "interchange-s2-14",
           "position": {
             "x": 286.43,
             "y": 22,
@@ -2544,59 +2658,77 @@
           "note": "高速路障营地略北侧集装箱旁保温砖上"
         },
         {
-          "id": "interchange-s2-14",
+          "id": "interchange-s2-15",
           "position": {
             "x": -187.37,
             "y": 22,
             "z": -347.42
           },
           "documentIds": [
+            "6aede7f3179ad57c2e08dc67",
             "6aede7f6c40bc141ae6e05f8"
           ],
           "status": "s2_new",
           "note": "发电站 UN 乌拉尔卡车车尾，蓝色荧光棒旁箱子上"
         },
         {
-          "id": "interchange-s2-15",
+          "id": "interchange-s2-16",
           "position": {
             "x": 259.32,
             "y": 22,
             "z": -429.69
           },
           "documentIds": [
+            "6aede7f3179ad57c2e08dc67",
             "6aede7f6c40bc141ae6e05f8"
           ],
           "status": "s2_new",
           "note": "通往街区转移点蓝色 UNTAR 帐篷右侧"
         },
         {
-          "id": "interchange-s2-16",
+          "id": "interchange-s2-17",
+          "position": {
+            "x": 272.05,
+            "y": 22,
+            "z": -427.4
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67",
+            "6aede7f6c40bc141ae6e05f8"
+          ],
+          "status": "s2_new",
+          "note": "通往街区转移点处的木托盘上"
+        },
+        {
+          "id": "interchange-s2-18",
           "position": {
             "x": 40.27,
             "y": 27.763,
             "z": -205.803
           },
           "documentIds": [
-            "6aede7f3179ad57c2e08dc67"
+            "6aede7f3179ad57c2e08dc67",
+            "6aede7f6c40bc141ae6e05f8"
           ],
           "status": "s2_overlap",
           "note": "商场一层 IDEA 游乐区旁长椅上"
         },
         {
-          "id": "interchange-s2-17",
+          "id": "interchange-s2-19",
           "position": {
             "x": 73.85,
             "y": 28,
             "z": 121.04
           },
           "documentIds": [
-            "6aede7f3179ad57c2e08dc67"
+            "6aede7f3179ad57c2e08dc67",
+            "6aede7f6c40bc141ae6e05f8"
           ],
           "status": "s2_new",
           "note": "商场一层 OLI 服务台白色控制设备顶上"
         },
         {
-          "id": "interchange-s2-18",
+          "id": "interchange-s2-20",
           "position": {
             "x": -172.76,
             "y": 28,
@@ -2609,20 +2741,21 @@
           "note": "商场一层 Goshan 后库房箱子上"
         },
         {
-          "id": "interchange-s2-19",
+          "id": "interchange-s2-21",
           "position": {
             "x": 8.35,
             "y": 28,
             "z": -138.66
           },
           "documentIds": [
-            "6aede7f3179ad57c2e08dc67"
+            "6aede7f3179ad57c2e08dc67",
+            "6aede7f6c40bc141ae6e05f8"
           ],
           "status": "s2_new",
           "note": "商场一层 TTS 店铺柜台后旋转椅座面上"
         },
         {
-          "id": "interchange-s2-20",
+          "id": "interchange-s2-22",
           "position": {
             "x": 8.53,
             "y": 28,
@@ -2635,17 +2768,17 @@
           "note": "商场一层 Brutal 与 Mantis 之间扶梯底端沙发上"
         },
         {
-          "id": "interchange-s2-21",
+          "id": "interchange-s2-23",
           "position": {
-            "x": 272.05,
-            "y": 22,
-            "z": -427.4
+            "x": -11.65,
+            "y": 28,
+            "z": -32.42
           },
           "documentIds": [
             "6aede7f3179ad57c2e08dc67"
           ],
           "status": "s2_new",
-          "note": "通往街区转移点处的木托盘上"
+          "note": "商场一层 Kiba 军械店（需内外门钥匙）入口左侧射击靶前"
         }
       ]
     },
@@ -2714,6 +2847,7 @@
             "z": 457.6
           },
           "documentIds": [
+            "6aede7f3179ad57c2e08dc67",
             "6aede7f80d6d8715ffecbd7d"
           ],
           "status": "s2_new",
@@ -2722,11 +2856,12 @@
         {
           "id": "streets-of-tarkov-s2-6",
           "position": {
-            "x": -70.15,
+            "x": -69.99,
             "y": 11.5,
-            "z": 457.77
+            "z": 458.26
           },
           "documentIds": [
+            "6aede7f3179ad57c2e08dc67",
             "6aede7f80d6d8715ffecbd7d"
           ],
           "status": "s2_new",
@@ -2779,7 +2914,8 @@
             "z": 456.9
           },
           "documentIds": [
-            "6aede7f3179ad57c2e08dc67"
+            "6aede7f3179ad57c2e08dc67",
+            "6aede7f80d6d8715ffecbd7d"
           ],
           "status": "s2_new",
           "note": "南部仓库（D3）二层办公桌笔记本电脑上"
@@ -2805,7 +2941,8 @@
             "z": -87.27
           },
           "documentIds": [
-            "6aede7f3179ad57c2e08dc67"
+            "6aede7f3179ad57c2e08dc67",
+            "6aede7f80d6d8715ffecbd7d"
           ],
           "status": "s2_new",
           "note": "博览中心（Expo）建筑后部箱子上"
@@ -2839,18 +2976,31 @@
         {
           "id": "streets-of-tarkov-s2-15",
           "position": {
-            "x": 220.39,
-            "y": 3.5,
-            "z": -51.71
+            "x": 112.4,
+            "y": 5.24,
+            "z": -47
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s2_new",
+          "note": "Cardinal 公寓主卧倒地桌旁（悬空刷点）"
+        },
+        {
+          "id": "streets-of-tarkov-s2-16",
+          "position": {
+            "x": 112.7,
+            "y": 5.24,
+            "z": -40.6
           },
           "documentIds": [
             "6aede7f3179ad57c2e08dc67"
           ],
           "status": "s2_new",
-          "note": "Cardinal 区域主房间文件柜顶上"
+          "note": "Cardinal 公寓主房间文件柜顶上"
         },
         {
-          "id": "streets-of-tarkov-s2-16",
+          "id": "streets-of-tarkov-s2-17",
           "position": {
             "x": 274.5,
             "y": 11.5,
@@ -2863,7 +3013,7 @@
           "note": "Concordia 64 号公寓主卧绿色武器箱顶上"
         },
         {
-          "id": "streets-of-tarkov-s2-17",
+          "id": "streets-of-tarkov-s2-18",
           "position": {
             "x": 202.44,
             "y": 3.5,
@@ -2874,19 +3024,6 @@
           ],
           "status": "s2_new",
           "note": "学校（School）厨房微波炉旁"
-        },
-        {
-          "id": "streets-of-tarkov-s2-18",
-          "position": {
-            "x": 206.97,
-            "y": 3.5,
-            "z": 105.81
-          },
-          "documentIds": [
-            "6aede7f3179ad57c2e08dc67"
-          ],
-          "status": "s2_new",
-          "note": "学校（School）厨房柜台收银机旁"
         },
         {
           "id": "streets-of-tarkov-s2-19",
@@ -2900,6 +3037,19 @@
           ],
           "status": "s2_new",
           "note": "学校（School）右侧桌子上"
+        },
+        {
+          "id": "streets-of-tarkov-s2-20",
+          "position": {
+            "x": 206.97,
+            "y": 3.5,
+            "z": 105.81
+          },
+          "documentIds": [
+            "6aede7f3179ad57c2e08dc67"
+          ],
+          "status": "s2_new",
+          "note": "学校（School）厨房柜台收银机旁"
         }
       ]
     },
@@ -2937,6 +3087,45 @@
         {
           "id": "the-lab-s2-3",
           "position": {
+            "x": -121.861,
+            "y": 4.987,
+            "z": -360.918
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s2_overlap",
+          "note": "二层绿卡房（需绿卡）文件架旁桌角上"
+        },
+        {
+          "id": "the-lab-s2-4",
+          "position": {
+            "x": -172.529,
+            "y": 4.641,
+            "z": -342.282
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s2_overlap",
+          "note": "二层经理室过桥处会议桌上"
+        },
+        {
+          "id": "the-lab-s2-5",
+          "position": {
+            "x": -244.068,
+            "y": 5.013,
+            "z": -382.464
+          },
+          "documentIds": [
+            "6aede7f80d6d8715ffecbd7d"
+          ],
+          "status": "s2_overlap",
+          "note": "二层车库门控制室操作台旁"
+        },
+        {
+          "id": "the-lab-s2-6",
+          "position": {
             "x": -109.142,
             "y": 1.267,
             "z": -443.7
@@ -2948,7 +3137,7 @@
           "note": "一层生活区侧室桌面（生活区钥匙卡刷新杯子旁桌角）"
         },
         {
-          "id": "the-lab-s2-4",
+          "id": "the-lab-s2-7",
           "position": {
             "x": -123.42,
             "y": 5,
@@ -2976,6 +3165,7 @@
             "z": 292.41
           },
           "documentIds": [
+            "6aede7f95a386fe500765966",
             "6aede7f80d6d8715ffecbd7d"
           ],
           "status": "s2_new",
@@ -3045,7 +3235,8 @@
             "z": 144.83
           },
           "documentIds": [
-            "6aede7f95a386fe500765966"
+            "6aede7f95a386fe500765966",
+            "6aede7f80d6d8715ffecbd7d"
           ],
           "status": "s2_new",
           "note": "Tarbank / Empire 二层活动抽屉柜顶上"
@@ -3125,7 +3316,8 @@
             "z": 39.8
           },
           "documentIds": [
-            "6aede7f95a386fe500765966"
+            "6aede7f95a386fe500765966",
+            "6aede7f80d6d8715ffecbd7d"
           ],
           "status": "s2_new",
           "note": "TerraGroup 科技大楼二层 4 号房深处桌前显示器旁"
@@ -3193,7 +3385,8 @@
             "z": -1.44
           },
           "documentIds": [
-            "6aede7f95a386fe500765966"
+            "6aede7f95a386fe500765966",
+            "6aede7f80d6d8715ffecbd7d"
           ],
           "status": "s2_new",
           "note": "Skyside 大楼一层大堂前台桌子上"
@@ -3219,6 +3412,7 @@
             "z": 160.16
           },
           "documentIds": [
+            "6aede7f95a386fe500765966",
             "6aede7f80d6d8715ffecbd7d"
           ],
           "status": "s2_new",
@@ -3232,7 +3426,8 @@
             "z": 135.22
           },
           "documentIds": [
-            "6aede7f95a386fe500765966"
+            "6aede7f95a386fe500765966",
+            "6aede7f80d6d8715ffecbd7d"
           ],
           "status": "s2_new",
           "note": "Tartowers 售楼处一层大堂椅子上"
@@ -3245,7 +3440,8 @@
             "z": 25.83
           },
           "documentIds": [
-            "6aede7f95a386fe500765966"
+            "6aede7f95a386fe500765966",
+            "6aede7f80d6d8715ffecbd7d"
           ],
           "status": "s2_new",
           "note": "Joy Coffee 咖啡店吧台高脚凳座面上"
@@ -3272,6 +3468,7 @@
             "z": 68.3
           },
           "documentIds": [
+            "6aede7f95a386fe500765966",
             "6aede7f80d6d8715ffecbd7d"
           ],
           "status": "s2_new",

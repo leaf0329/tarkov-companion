@@ -39,10 +39,10 @@ describe('Season 2 document positions', () => {
         expect(point.documents).toHaveLength(point.documentIds.length);
         expect(['s2_overlap', 's2_new']).toContain(point.status);
         expect(point.note?.trim().length).toBeGreaterThan(0);
-        expect(point.source.checkedAt).toBe('2026-12-29');
+        expect(point.source.checkedAt).toBe('2026-12-30');
       }
     }
-    expect(total).toBe(238);
+    expect(total).toBe(250);
   });
   it('shows shared positions once when day/night or Ground Zero 21+ map IDs are merged', () => {
     const floor = 'Ground_Floor';

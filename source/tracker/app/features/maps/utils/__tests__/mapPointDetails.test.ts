@@ -211,7 +211,7 @@ describe('map point floor and extraction details', () => {
         source: {
           label: 'Tarkov Docs Map + tarkov.dev',
           url: 'https://tarkovdocsmap.com/',
-          checkedAt: '2026-12-29',
+          checkedAt: '2026-12-30',
         },
       },
       t
@@ -222,7 +222,7 @@ describe('map point floor and extraction details', () => {
     expect(popup.textContent).toContain('Season 2 verified (overlaps Season 1)');
     expect(popup.textContent).toContain('Location hint');
     expect(popup.textContent).toContain('Office 1F desk drawer <img src=x>');
-    expect(popup.textContent).toContain('2026-12-29');
+    expect(popup.textContent).toContain('2026-12-30');
     expect(popup.querySelector('img')).toBeNull();
   });
 });

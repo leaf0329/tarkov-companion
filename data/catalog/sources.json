@@ -1,9 +1,9 @@
 {
   "scope": "public game metadata only; no player progress or account identifiers sent",
-  "checkedAt": "2026-12-29",
+  "checkedAt": "2026-12-30",
   "stringHydration": {
     "url": "https://tarkovtracker.org/api/tarkov/strings?lang=zh&gameMode=pve",
-    "entries": 64564,
+    "entries": 64868,
     "overlay": "1.245"
   },
   "records": [
@@ -11,61 +11,61 @@
       "name": "bootstrap",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/bootstrap?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-29T09:22:02.389Z",
+      "fetchedAt": "2026-12-30T12:27:55.371Z",
       "bytes": 8024
     },
     {
       "name": "tasks-core",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/tasks-core?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-29T09:22:03.356Z",
-      "bytes": 3747381,
+      "fetchedAt": "2026-12-30T12:28:00.310Z",
+      "bytes": 4789800,
       "overlay": "1.245"
     },
     {
       "name": "tasks-objectives",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/tasks-objectives?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-29T09:22:02.638Z",
-      "bytes": 1500291,
+      "fetchedAt": "2026-12-30T12:27:57.813Z",
+      "bytes": 1476123,
       "overlay": "1.245"
     },
     {
       "name": "tasks-rewards",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/tasks-rewards?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-29T09:22:04.425Z",
-      "bytes": 728319,
+      "fetchedAt": "2026-12-30T12:28:03.788Z",
+      "bytes": 690903,
       "overlay": "1.245"
     },
     {
       "name": "hideout",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/hideout?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-29T09:22:05.449Z",
-      "bytes": 281561,
+      "fetchedAt": "2026-12-30T12:28:01.678Z",
+      "bytes": 284678,
       "overlay": "1.245"
     },
     {
       "name": "items-lite",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/items-lite?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-29T09:22:09.290Z",
-      "bytes": 8186053,
+      "fetchedAt": "2026-12-30T12:28:05.571Z",
+      "bytes": 8192488,
       "overlay": "1.245"
     },
     {
       "name": "map-spawns",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/map-spawns?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-29T09:22:11.699Z",
-      "bytes": 440300
+      "fetchedAt": "2026-12-30T12:28:07.582Z",
+      "bytes": 440289
     },
     {
       "name": "editions",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/editions?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-29T09:22:10.487Z",
+      "fetchedAt": "2026-12-30T12:28:08.157Z",
       "bytes": 118772,
       "overlay": "1.245"
     },
@@ -73,8 +73,8 @@
       "name": "prestige",
       "language": "zh",
       "url": "https://tarkovtracker.org/api/tarkov/prestige?lang=zh&gameMode=pve",
-      "fetchedAt": "2026-12-29T09:22:11.659Z",
-      "bytes": 57833,
+      "fetchedAt": "2026-12-30T12:28:06.894Z",
+      "bytes": 58381,
       "overlay": "1.245"
     }
   ],
